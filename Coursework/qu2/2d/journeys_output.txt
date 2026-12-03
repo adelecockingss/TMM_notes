@@ -1,0 +1,93 @@
+Journey searches on BODS, Wednesday 9 December 2026
+
+Temple Meads (5 stops) -> Bath Bus Station (15 stops), leaving 09:00
+  no walking (lazy passenger):
+    ride X39   09:09 Temple Meads Stn  ->  09:56 Bus Station
+    ARRIVE 09:56: 56 min after 09:00, 1 bus(es), 0 change(s)
+  with walking:
+    ride X39   09:09 Temple Meads Stn  ->  09:56 Bus Station
+    ARRIVE 09:56: 56 min after 09:00, 1 bus(es), 0 change(s)
+
+Southmead Hospital (4 stops) -> Hengrove Park (2 stops), leaving 09:00
+  no walking (lazy passenger):
+    ride 505   09:00 Southmead Hospital  ->  09:05 Muller Road Top
+    wait  until 09:05 at Muller Road Top
+    ride 76    09:05 Muller Road Top  ->  10:01 Bridge Campus
+    wait  until 10:01 at Bridge Campus
+    ride 36    10:01 Bridge Campus  ->  10:04 Hengrove Park
+    ARRIVE 10:04: 64 min after 09:00, 3 bus(es), 2 change(s)
+  with walking:
+    ride 505   09:00 Southmead Hospital  ->  09:05 Muller Road Top
+    wait  until 09:05 at Muller Road Top
+    ride 76    09:05 Muller Road Top  ->  10:01 Bridge Campus
+    wait  until 10:01 at Bridge Campus
+    ride 36    10:01 Bridge Campus  ->  10:04 Hengrove Park
+    ARRIVE 10:04: 64 min after 09:00, 3 bus(es), 2 change(s)
+
+Emersons Green (6 stops) -> Ashton Gate (3 stops), leaving 09:00
+  no walking (lazy passenger):
+    ride 48x   09:02 Church Farm Road  ->  09:46 Bond Street
+    wait  until 09:48 at Bond Street
+    ride 41    09:48 Bond Street  ->  09:55 Merchants Road
+    wait  until 10:00 at Merchants Road
+    ride X6    10:00 Merchants Road  ->  10:05 David Lloyd Leisure Centre
+    wait  until 10:09 at David Lloyd Leisure Centre
+    ride U2    10:09 David Lloyd Leisure Centre  ->  10:11 Blackmoors Lane
+    ARRIVE 10:11: 71 min after 09:00, 4 bus(es), 3 change(s)
+  with walking:
+    ride 48x   09:02 Church Farm Road  ->  09:50 The Centre
+    walk  The Centre -> The Centre (191 m, 3 min)
+    wait  until 09:55 at The Centre
+    ride 9     09:55 The Centre  ->  09:59 Merchants Road
+    wait  until 10:00 at Merchants Road
+    ride X1    10:00 Merchants Road  ->  10:03 Winterstoke Road
+    walk  Winterstoke Road -> Blackmoors Lane (124 m, 2 min)
+    ARRIVE 10:05: 65 min after 09:00, 3 bus(es), 2 change(s)
+
+Royal United Hospital (3 stops) -> Keynsham Station (6 stops), leaving 09:00
+  no walking (lazy passenger):
+    ride 4     09:06 RUH - A&E  ->  09:09 The Weston
+    wait  until 09:33 at The Weston
+    ride U5    09:33 The Weston  ->  09:45 The Globe
+    wait  until 09:47 at The Globe
+    ride A4    09:47 The Globe  ->  10:04 Keynsham Church
+    ARRIVE 10:04: 64 min after 09:00, 3 bus(es), 2 change(s)
+  with walking:
+    ride 4     09:06 RUH - A&E  ->  09:08 Chelsea Road
+    walk  Chelsea Road -> Horstmann Close (223 m, 3 min)
+    wait  until 09:16 at Horstmann Close
+    ride X39   09:16 Horstmann Close  ->  09:36 Hicks Gate
+    walk  Hicks Gate -> Hicks Gate (58 m, 1 min)
+    wait  until 09:40 at Hicks Gate
+    ride 43    09:40 Hicks Gate  ->  09:46 Keynsham Church
+    ARRIVE 09:46: 46 min after 09:00, 3 bus(es), 2 change(s)
+
+Weston-super-Mare Station (4 stops) -> Airport Bus Station (6 stops), leaving 09:00
+  no walking (lazy passenger):
+    ride A3    09:00 Station Approach  ->  09:49 Public Transport Interchange
+    ARRIVE 09:49: 49 min after 09:00, 1 bus(es), 0 change(s)
+  with walking:
+    ride A3    09:00 Station Approach  ->  09:49 Public Transport Interchange
+    ARRIVE 09:49: 49 min after 09:00, 1 bus(es), 0 change(s)
+
+Anchor Road (3 stops) -> Vicarage Road (3 stops), leaving 09:00
+  no walking (lazy passenger):
+    ride X6    09:05 Anchor Road  ->  09:12 Bus Station
+    wait  until 09:13 at Bus Station
+    ride X39   09:13 Bus Station  ->  09:25 Temple Meads Stn
+    wait  until 09:29 at Temple Meads Stn
+    ride 100   09:29 Temple Meads Stn  ->  09:43 St Peter's Church
+    ARRIVE 09:43: 43 min after 09:00, 3 bus(es), 2 change(s)
+  with walking:
+    walk  Anchor Road -> The Centre (278 m, 4 min)
+    wait  until 09:08 at The Centre
+    ride 75    09:08 The Centre  ->  09:28 Vicarage Road
+    ARRIVE 09:28: 28 min after 09:00, 1 bus(es), 0 change(s)
+
+Temple Meads (5 stops) -> Bath Bus Station (15 stops), leaving 23:00
+  no walking (lazy passenger):
+    ride 39    23:06 Temple Meads Stn  ->  23:46 Bus Station
+    ARRIVE 23:46: 46 min after 23:00, 1 bus(es), 0 change(s)
+  with walking:
+    ride 39    23:06 Temple Meads Stn  ->  23:46 Bus Station
+    ARRIVE 23:46: 46 min after 23:00, 1 bus(es), 0 change(s)

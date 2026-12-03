@@ -1,0 +1,16 @@
+,BODSitm_south_west_gtfs,NationalRail__mdb-3716-202612030120,NSW_Sydney_mdb-2449-202612030206
+publisher,Bus Open Data Service (BODS),Planar Network,(no feed_info.txt)
+files,"agency.txt, calendar.txt, calendar_dates.txt, feed_info.txt, routes.txt, shapes.txt, stop_times.txt, stops.txt, trips.txt","agency.txt, areas.txt, attributions.txt, calendar.txt, calendar_dates.txt, feed_info.txt, routes.txt, shapes.txt, stop_areas.txt, stop_times.txt, stops.txt, transfers.txt, trips.txt","agency.txt, calendar.txt, calendar_dates.txt, levels.txt, notes.txt, pathways.txt, routes.txt, shapes.txt, stop_times.txt, stops.txt, trips.txt"
+agencies,108,41,685
+timezone,Europe/London,Europe/London,Australia/Sydney
+routes,1816,94,10167
+stops (boarding points),42912,6132,90922
+stations (parent),91,3076,78084
+extent lat,50.03 to 52.19,50.12 to 58.39,-37.04 to -28.19
+extent lon,-5.68 to -0.59,-7.57 to 1.72,141.48 to 153.60
+trips,369023,326950,201317
+service dates,20261127 to 20271227,20210103 to 20991231,20261203 to 20270303
+trips on 2026-12-09,45539,25453,59287
+stop_times rows,12752377,3491645,5388814
+departure times,00:00 to 33:00,02:00 to 32:45,00:00 to 34:25
+calls after 24:00,256023,108094,109096

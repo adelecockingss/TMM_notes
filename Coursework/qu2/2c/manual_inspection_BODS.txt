@@ -1,0 +1,138 @@
+MANUAL INSPECTION: BODS (BODSitm_south_west_gtfs), day 2026-12-09
+graph: 466,761 nodes, 6,888,177 edges
+
+====================================================================================================
+CHECK 1 - nodes of trip VJ369d5c5697ac7bd3ace498a1fe695482c0c4801f (route X39)
+left: rows of stop_times.txt | right: nodes v = (s, t, r, k) built by the code
+ seq stop_id          arrive   depart |   k s (stop)            t (HH:MM)  match?
+   0 0180BAA01330   09:05:00 09:05:00 |   1 018G0001          545   09:05  yes
+   1 0180BAC30345   09:08:00 09:08:00 |   2 0180BAC30345      548   09:08  yes
+   2 0180BAC30346   09:09:00 09:09:00 |   3 0180BAC30346      549   09:09  yes
+   3 0180BAC30347   09:10:00 09:10:00 |   4 0180BAC30347      550   09:10  yes
+   4 0180BAC30352   09:11:00 09:11:00 |   5 0180BAC30352      551   09:11  yes
+   5 0180BAC30356   09:13:00 09:13:00 |   6 0180BAC30356      553   09:13  yes
+   6 0180BAC30357   09:14:00 09:14:00 |   7 0180BAC30357      554   09:14  yes
+   7 0180BAC30359   09:15:00 09:15:00 |   8 0180BAC30359      555   09:15  yes
+   8 0180BAC30375   09:16:00 09:16:00 |   9 0180BAC30375      556   09:16  yes
+   9 0180BAC30374   09:17:00 09:17:00 |  10 0180BAC30374      557   09:17  yes
+  10 0180BAC30372   09:18:00 09:18:00 |  11 0180BAC30372      558   09:18  yes
+  11 0180BAC30369   09:19:00 09:19:00 |  12 0180BAC30369      559   09:19  yes
+  12 0180BAC30661   09:19:00 09:19:00 |  13 0180BAC30661      559   09:19  yes
+  13 0180BAC30663   09:21:00 09:21:00 |  14 0180BAC30663      561   09:21  yes
+  14 0180BAC30665   09:23:00 09:23:00 |  15 0180BAC30665      563   09:23  yes
+  15 0180BAC30668   09:24:00 09:24:00 |  16 0180BAC30668      564   09:24  yes
+  16 0180BAC30671   09:25:00 09:25:00 |  17 0180BAC30671      565   09:25  yes
+  17 0180BAC30673   09:27:00 09:27:00 |  18 0180BAC30673      567   09:27  yes
+  18 0180BAC30675   09:28:00 09:28:00 |  19 0180BAC30675      568   09:28  yes
+  19 0180BAC30676   09:28:00 09:28:00 |  20 0180BAC30676      568   09:28  yes
+  20 0180BAC30678   09:29:00 09:29:00 |  21 0180BAC30678      569   09:29  yes
+  21 0180BAC30680   09:30:00 09:30:00 |  22 0180BAC30680      570   09:30  yes
+  22 0180BAC30682   09:31:00 09:31:00 |  23 0180BAC30682      571   09:31  yes
+  23 0100BAC30684   09:36:00 09:36:00 |  24 0100BAC30684      576   09:36  yes
+  24 0100BRA10889   09:37:00 09:37:00 |  25 0100BRA10889      577   09:37  yes
+  25 0100BRA10890   09:38:00 09:38:00 |  26 0100BRA10890      578   09:38  yes
+  26 0100BRA10191   09:40:00 09:40:00 |  27 0100BRA10191      580   09:40  yes
+  27 0100BRC53398   09:42:00 09:42:00 |  28 0100BRC53398      582   09:42  yes
+  28 0100BRA10930   09:44:00 09:44:00 |  29 0100BRA10930      584   09:44  yes
+  29 0100BRA10931   09:45:00 09:45:00 |  30 0100BRA10931      585   09:45  yes
+  30 0100BRA10933   09:46:00 09:46:00 |  31 0100BRA10933      586   09:46  yes
+  31 0100BRA10439   09:47:00 09:47:00 |  32 0100BRA10439      587   09:47  yes
+  32 0100BRA10440   09:48:00 09:48:00 |  33 0100BRA10440      588   09:48  yes
+  33 0100BRA10441   09:49:00 09:49:00 |  34 0100BRA10441      589   09:49  yes
+  34 0100BRP90318   09:55:00 09:55:00 |  35 0100BRP90318      595   09:55  yes
+  35 0100BRA10796   09:56:00 09:56:00 |  36 0100BRA10796      596   09:56  yes
+  36 0100BRX32922   10:01:00 10:01:00 |  37 0100BRX32922      601   10:01  yes
+  37 0100BRP90340   10:04:00 10:04:00 |  38 0100BRP90340      604   10:04  yes
+  38 01000053207    10:07:00 10:07:00 |  39 010G0001          607   10:07  yes
+-> 39 of 39 nodes match their stop_times.txt row (k = position in the trip, t = departure time, arrival time at the last stop)
+
+====================================================================================================
+CHECK 2 - travel edges of trip VJ369d5c5697ac7bd3ace498a1fe695482c0c4801f
+left: time difference worked out from stop_times.txt | right: edge built by the code
+  0180BAA01330   -> 0180BAC30345   file:   3.0 min | graph:   3.0 min  yes
+  0180BAC30345   -> 0180BAC30346   file:   1.0 min | graph:   1.0 min  yes
+  0180BAC30346   -> 0180BAC30347   file:   1.0 min | graph:   1.0 min  yes
+  0180BAC30347   -> 0180BAC30352   file:   1.0 min | graph:   1.0 min  yes
+  0180BAC30352   -> 0180BAC30356   file:   2.0 min | graph:   2.0 min  yes
+  0180BAC30356   -> 0180BAC30357   file:   1.0 min | graph:   1.0 min  yes
+  0180BAC30357   -> 0180BAC30359   file:   1.0 min | graph:   1.0 min  yes
+  0180BAC30359   -> 0180BAC30375   file:   1.0 min | graph:   1.0 min  yes
+  0180BAC30375   -> 0180BAC30374   file:   1.0 min | graph:   1.0 min  yes
+  0180BAC30374   -> 0180BAC30372   file:   1.0 min | graph:   1.0 min  yes
+  0180BAC30372   -> 0180BAC30369   file:   1.0 min | graph:   1.0 min  yes
+  0180BAC30369   -> 0180BAC30661   file:   0.0 min | graph:   0.0 min  yes
+  0180BAC30661   -> 0180BAC30663   file:   2.0 min | graph:   2.0 min  yes
+  0180BAC30663   -> 0180BAC30665   file:   2.0 min | graph:   2.0 min  yes
+  0180BAC30665   -> 0180BAC30668   file:   1.0 min | graph:   1.0 min  yes
+  0180BAC30668   -> 0180BAC30671   file:   1.0 min | graph:   1.0 min  yes
+  0180BAC30671   -> 0180BAC30673   file:   2.0 min | graph:   2.0 min  yes
+  0180BAC30673   -> 0180BAC30675   file:   1.0 min | graph:   1.0 min  yes
+  0180BAC30675   -> 0180BAC30676   file:   0.0 min | graph:   0.0 min  yes
+  0180BAC30676   -> 0180BAC30678   file:   1.0 min | graph:   1.0 min  yes
+  0180BAC30678   -> 0180BAC30680   file:   1.0 min | graph:   1.0 min  yes
+  0180BAC30680   -> 0180BAC30682   file:   1.0 min | graph:   1.0 min  yes
+  0180BAC30682   -> 0100BAC30684   file:   5.0 min | graph:   5.0 min  yes
+  0100BAC30684   -> 0100BRA10889   file:   1.0 min | graph:   1.0 min  yes
+  0100BRA10889   -> 0100BRA10890   file:   1.0 min | graph:   1.0 min  yes
+  0100BRA10890   -> 0100BRA10191   file:   2.0 min | graph:   2.0 min  yes
+  0100BRA10191   -> 0100BRC53398   file:   2.0 min | graph:   2.0 min  yes
+  0100BRC53398   -> 0100BRA10930   file:   2.0 min | graph:   2.0 min  yes
+  0100BRA10930   -> 0100BRA10931   file:   1.0 min | graph:   1.0 min  yes
+  0100BRA10931   -> 0100BRA10933   file:   1.0 min | graph:   1.0 min  yes
+  0100BRA10933   -> 0100BRA10439   file:   1.0 min | graph:   1.0 min  yes
+  0100BRA10439   -> 0100BRA10440   file:   1.0 min | graph:   1.0 min  yes
+  0100BRA10440   -> 0100BRA10441   file:   1.0 min | graph:   1.0 min  yes
+  0100BRA10441   -> 0100BRP90318   file:   6.0 min | graph:   6.0 min  yes
+  0100BRP90318   -> 0100BRA10796   file:   1.0 min | graph:   1.0 min  yes
+  0100BRA10796   -> 0100BRX32922   file:   5.0 min | graph:   5.0 min  yes
+  0100BRX32922   -> 0100BRP90340   file:   3.0 min | graph:   3.0 min  yes
+  0100BRP90340   -> 01000053207    file:   3.0 min | graph:   3.0 min  yes
+-> 38 of 38 travel edges match (graph has 38 for this trip)
+
+====================================================================================================
+CHECK 3 - transfers out of Temple Meads Stn (stop 0100BRP90318): trip VJ0a07516b3ef9716aaa136d55db6ac798a5f6759e arrives 09:00
+left: every call at this stop in stop_times.txt between 09:00 and 10:00, with the rules applied by hand | right: is there an edge?
+trip                                         route         departs  runs?  board?  onward?  expected | graph  match?
+VJ94477323134bd2fa5bbd122adc112381d00168ee   376          09:00:00    yes     yes      yes      edge |  edge  yes
+VJ11ba27fae242d9733cedfba22022d57e11b51fe6   X39          09:02:00    yes     yes      yes      edge |  edge  yes
+VJc635369c4b83135f27c1285e8862391849bd83d0   X39          09:02:00    yes     yes      yes      edge |  edge  yes
+VJ0f6cf53f34c2a5cd6a1bced1b71c998b70af7043   43           09:06:00    yes     yes      yes      edge |  edge  yes
+VJ71947879b930d67437e8b5d7d507c6ce2fe556bd   43           09:06:00    yes     yes      yes      edge |  edge  yes
+VJca2c93207fc3697927475f41b376a8b2920c7d66   43           09:06:00    yes     yes      yes      edge |  edge  yes
+VJ3a03cd5c09db2ea1f0f190870de7abdb6da3ade2   16           09:09:00    yes     yes      yes      edge |  edge  yes
+VJa610e7664728708a515fc1f8b877efd8bfb59af2   16           09:09:00    yes     yes      yes      edge |  edge  yes
+VJ4f02e4333740d473b585aab4dec3f16a772457e2   45           09:13:00    yes     yes      yes      edge |  edge  yes
+VJeb62d1a1d2ecd64398034be60e73545196368131   45           09:13:00    yes     yes      yes      edge |  edge  yes
+VJ656021ce41e5d7fb05807176ff595e3a1267584d   X39          09:16:00    yes     yes      yes      edge |  edge  yes
+VJ7ff425e211d0b069924dcebc1ccaa58e7c1b8b49   X39          09:16:00    yes     yes      yes      edge |  edge  yes
+VJ29f3460e9d367d0cdca0289178d0c7ada26b0f57   70           09:17:00    yes     yes      yes      edge |  edge  yes
+VJb57d8cd9c5a28f59a798ad0c7d4d21f76b40f36d   70           09:17:00    yes     yes      yes      edge |  edge  yes
+VJ78a6f6e32492e8b9efb529c6b7f3ad0fa963b090   172          09:23:00    yes     yes      yes      edge |  edge  yes
+VJb8d23affea36cd15d3ba57c98a46c7897a2e6522   172          09:23:00    yes     yes      yes      edge |  edge  yes
+VJ8bbf9e2639d4ec74696e767f65e203135ff4f8ae   44           09:25:00    yes     yes      yes      edge |  edge  yes
+VJ9873014fda2ee4f31860fa79673102748d32d96c   44           09:25:00    yes     yes      yes      edge |  edge  yes
+VJ0472c198070a70e336bb09f85673fcd516e82d96   X39          09:28:00    yes     yes      yes      edge |  edge  yes
+VJ08ef15b2a0a6a4e0dffd7116aac7ef164275daaa   X39          09:28:00    yes     yes      yes      edge |  edge  yes
+VJ3564e06ecbbe0f110c3a58d1f9b66309b30476b0   43           09:36:00    yes     yes      yes      edge |  edge  yes
+VJ69b71a1cba23fa8ac92cf3e13987bb0c66a3aaad   43           09:36:00    yes     yes      yes      edge |  edge  yes
+VJab521b52f3fac75a1b9f43bd284f3de6bbc948fb   43           09:36:00    yes     yes      yes      edge |  edge  yes
+VJ662d8d791e616e135fbbb60b3365910f6765ae41   70           09:37:00    yes     yes      yes      edge |  edge  yes
+VJa1d5a2c29572677e94fceb2bb49fc901620da340   70           09:37:00    yes     yes      yes      edge |  edge  yes
+VJbc1bea6f48c625433cf4b7c1aa656fe5da7ef357   16           09:40:00    yes     yes      yes      edge |  edge  yes
+VJfa0aba824caf8f41089c63306f3f3320a5af7581   16           09:40:00    yes     yes      yes      edge |  edge  yes
+VJ5d99fcbcb062c54c7afb10f883b8f5d1e6351b0a   X39          09:41:00    yes     yes      yes      edge |  edge  yes
+VJdd0d9dabf9ec630c550631c30fca6cbdad7119c9   X39          09:41:00    yes     yes      yes      edge |  edge  yes
+VJc2bf7bb9dd5ecdf7b833df930d14c391fde8c530   45           09:43:00    yes     yes      yes      edge |  edge  yes
+VJe9ec4bc587cb3abd556ee9e8798634f35cfd7f71   45           09:43:00    yes     yes      yes      edge |  edge  yes
+VJ7298278d8040668aface74d08bed9abc6cb45535   522          09:46:00    yes     yes      yes      edge |  edge  yes
+VJa663796b260d02e8d90e736eb222bc9f8dabed1f   522          09:46:00    yes     yes      yes      edge |  edge  yes
+VJb97c6c0537e0029f480b7d253bc1ed48fdfe977d   44           09:53:00    yes     yes      yes      edge |  edge  yes
+VJff976970d4516e55035d0c2ba278166613301421   44           09:53:00    yes     yes      yes      edge |  edge  yes
+VJ369d5c5697ac7bd3ace498a1fe695482c0c4801f   X39          09:55:00    yes     yes      yes      edge |  edge  yes
+VJf37d8165fc8a98a477920243303c8bd54bfda99c   X39          09:55:00    yes     yes      yes      edge |  edge  yes
+VJb821579c1ae28c4d0d5fcc7a49706288f1349b4d   70           09:57:00    yes     yes      yes      edge |  edge  yes
+VJfbd04d45f513bca2f7f9cce23b953a2fdfbe3069   70           09:57:00    yes     yes      yes      edge |  edge  yes
+VJ922ed4d1a33f5168cc408047bda08107afbbd6e7   376          09:58:00    yes     yes      yes      edge |  edge  yes
+VJe36a9b4a962311e3e384d170becb16f159e35aea   376          09:58:00    yes     yes      yes      edge |  edge  yes
+   (+ 304 more calls in the file by trips that do not run on 2026-12-09: 304 of 304 correctly have no edge)
+-> 345 of 345 calls agree: an edge exists exactly when the trip runs that day, passengers may board, and it continues onward (41 transfer edges in the graph)
