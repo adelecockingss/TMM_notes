@@ -1,0 +1,922 @@
+
+Temple Meads (5 stops) -> Bath Bus Station (15 stops), leaving 09:00 - no walking (lazy passenger)
+  S  (virtual source, t0 = 09:00)
+       --start edge, wait 9 min-->
+  v = (Temple Meads Stn, 09:09, route X39 trip VJa2f9ae0a.., k=5)
+       --travel edge, 3 min-->
+  v = (Totterdown Bridge, 09:12, route X39 trip VJa2f9ae0a.., k=6)
+       --travel edge, 0 min-->
+  v = (Paintworks, 09:12, route X39 trip VJa2f9ae0a.., k=7)
+       --travel edge, 2 min-->
+  v = (Arnos Court, 09:14, route X39 trip VJa2f9ae0a.., k=8)
+       --travel edge, 2 min-->
+  v = (Tramway Road, 09:16, route X39 trip VJa2f9ae0a.., k=9)
+       --travel edge, 0 min-->
+  v = (Eagle Road, 09:16, route X39 trip VJa2f9ae0a.., k=10)
+       --travel edge, 2 min-->
+  v = (Brislington Square, 09:18, route X39 trip VJa2f9ae0a.., k=11)
+       --travel edge, 1 min-->
+  v = (Flowers Hill, 09:19, route X39 trip VJa2f9ae0a.., k=12)
+       --travel edge, 2 min-->
+  v = (Emery Road, 09:21, route X39 trip VJa2f9ae0a.., k=13)
+       --travel edge, 2 min-->
+  v = (Brislington House, 09:23, route X39 trip VJa2f9ae0a.., k=14)
+       --travel edge, 0 min-->
+  v = (Hicks Gate, 09:23, route X39 trip VJa2f9ae0a.., k=15)
+       --travel edge, 5 min-->
+  v = (Ellsbridge House, 09:28, route X39 trip VJa2f9ae0a.., k=16)
+       --travel edge, 1 min-->
+  v = (Pixash Lane, 09:29, route X39 trip VJa2f9ae0a.., k=17)
+       --travel edge, 0 min-->
+  v = (Copse Road, 09:29, route X39 trip VJa2f9ae0a.., k=18)
+       --travel edge, 1 min-->
+  v = (Norman Road, 09:30, route X39 trip VJa2f9ae0a.., k=19)
+       --travel edge, 2 min-->
+  v = (Tyning Road, 09:32, route X39 trip VJa2f9ae0a.., k=20)
+       --travel edge, 1 min-->
+  v = (The Shallows, 09:33, route X39 trip VJa2f9ae0a.., k=21)
+       --travel edge, 2 min-->
+  v = (Dryleaze, 09:35, route X39 trip VJa2f9ae0a.., k=22)
+       --travel edge, 0 min-->
+  v = (Corston Lane, 09:35, route X39 trip VJa2f9ae0a.., k=23)
+       --travel edge, 2 min-->
+  v = (The Globe, 09:37, route X39 trip VJa2f9ae0a.., k=24)
+       --travel edge, 1 min-->
+  v = (Twerton Fork, 09:38, route X39 trip VJa2f9ae0a.., k=25)
+       --travel edge, 2 min-->
+  v = (Newbridge Gardens, 09:40, route X39 trip VJa2f9ae0a.., k=26)
+       --travel edge, 1 min-->
+  v = (Rudmore Park, 09:41, route X39 trip VJa2f9ae0a.., k=27)
+       --travel edge, 1 min-->
+  v = (Charmouth Road, 09:42, route X39 trip VJa2f9ae0a.., k=28)
+       --travel edge, 1 min-->
+  v = (Horstmann Close, 09:43, route X39 trip VJa2f9ae0a.., k=29)
+       --travel edge, 2 min-->
+  v = (The Weston, 09:45, route X39 trip VJa2f9ae0a.., k=30)
+       --travel edge, 1 min-->
+  v = (Windsor Villas, 09:46, route X39 trip VJa2f9ae0a.., k=31)
+       --travel edge, 1 min-->
+  v = (Park Lane, 09:47, route X39 trip VJa2f9ae0a.., k=32)
+       --travel edge, 1 min-->
+  v = (Comfortable Place, 09:48, route X39 trip VJa2f9ae0a.., k=33)
+       --travel edge, 1 min-->
+  v = (Nile Street, 09:49, route X39 trip VJa2f9ae0a.., k=34)
+       --travel edge, 2 min-->
+  v = (James Street West, 09:51, route X39 trip VJa2f9ae0a.., k=35)
+       --travel edge, 2 min-->
+  v = (James Street West, 09:53, route X39 trip VJa2f9ae0a.., k=36)
+       --travel edge, 3 min-->
+  v = (Bus Station, 09:56, route X39 trip VJa2f9ae0a.., k=37)
+       --end edge, 0 min-->
+  D  (virtual destination)
+  T(P) = sum of edge weights = 56 min (33 nodes, 34 edges including S and D)
+
+Temple Meads (5 stops) -> Bath Bus Station (15 stops), leaving 09:00 - with walking
+  S  (virtual source, t0 = 09:00)
+       --start edge, wait 9 min-->
+  v = (Temple Meads Stn, 09:09, route X39 trip VJ19915bbe.., k=5)
+       --travel edge, 3 min-->
+  v = (Totterdown Bridge, 09:12, route X39 trip VJ19915bbe.., k=6)
+       --travel edge, 0 min-->
+  v = (Paintworks, 09:12, route X39 trip VJ19915bbe.., k=7)
+       --travel edge, 2 min-->
+  v = (Arnos Court, 09:14, route X39 trip VJ19915bbe.., k=8)
+       --travel edge, 2 min-->
+  v = (Tramway Road, 09:16, route X39 trip VJ19915bbe.., k=9)
+       --travel edge, 0 min-->
+  v = (Eagle Road, 09:16, route X39 trip VJ19915bbe.., k=10)
+       --travel edge, 2 min-->
+  v = (Brislington Square, 09:18, route X39 trip VJ19915bbe.., k=11)
+       --travel edge, 1 min-->
+  v = (Flowers Hill, 09:19, route X39 trip VJ19915bbe.., k=12)
+       --travel edge, 2 min-->
+  v = (Emery Road, 09:21, route X39 trip VJ19915bbe.., k=13)
+       --travel edge, 2 min-->
+  v = (Brislington House, 09:23, route X39 trip VJ19915bbe.., k=14)
+       --travel edge, 0 min-->
+  v = (Hicks Gate, 09:23, route X39 trip VJ19915bbe.., k=15)
+       --travel edge, 5 min-->
+  v = (Ellsbridge House, 09:28, route X39 trip VJ19915bbe.., k=16)
+       --travel edge, 1 min-->
+  v = (Pixash Lane, 09:29, route X39 trip VJ19915bbe.., k=17)
+       --travel edge, 0 min-->
+  v = (Copse Road, 09:29, route X39 trip VJ19915bbe.., k=18)
+       --travel edge, 1 min-->
+  v = (Norman Road, 09:30, route X39 trip VJ19915bbe.., k=19)
+       --travel edge, 2 min-->
+  v = (Tyning Road, 09:32, route X39 trip VJ19915bbe.., k=20)
+       --travel edge, 1 min-->
+  v = (The Shallows, 09:33, route X39 trip VJ19915bbe.., k=21)
+       --travel edge, 2 min-->
+  v = (Dryleaze, 09:35, route X39 trip VJ19915bbe.., k=22)
+       --travel edge, 0 min-->
+  v = (Corston Lane, 09:35, route X39 trip VJ19915bbe.., k=23)
+       --travel edge, 2 min-->
+  v = (The Globe, 09:37, route X39 trip VJ19915bbe.., k=24)
+       --travel edge, 1 min-->
+  v = (Twerton Fork, 09:38, route X39 trip VJ19915bbe.., k=25)
+       --travel edge, 2 min-->
+  v = (Newbridge Gardens, 09:40, route X39 trip VJ19915bbe.., k=26)
+       --travel edge, 1 min-->
+  v = (Rudmore Park, 09:41, route X39 trip VJ19915bbe.., k=27)
+       --travel edge, 1 min-->
+  v = (Charmouth Road, 09:42, route X39 trip VJ19915bbe.., k=28)
+       --travel edge, 1 min-->
+  v = (Horstmann Close, 09:43, route X39 trip VJ19915bbe.., k=29)
+       --travel edge, 2 min-->
+  v = (The Weston, 09:45, route X39 trip VJ19915bbe.., k=30)
+       --travel edge, 1 min-->
+  v = (Windsor Villas, 09:46, route X39 trip VJ19915bbe.., k=31)
+       --travel edge, 1 min-->
+  v = (Park Lane, 09:47, route X39 trip VJ19915bbe.., k=32)
+       --travel edge, 1 min-->
+  v = (Comfortable Place, 09:48, route X39 trip VJ19915bbe.., k=33)
+       --travel edge, 1 min-->
+  v = (Nile Street, 09:49, route X39 trip VJ19915bbe.., k=34)
+       --travel edge, 2 min-->
+  v = (James Street West, 09:51, route X39 trip VJ19915bbe.., k=35)
+       --travel edge, 2 min-->
+  v = (James Street West, 09:53, route X39 trip VJ19915bbe.., k=36)
+       --travel edge, 3 min-->
+  v = (Bus Station, 09:56, route X39 trip VJ19915bbe.., k=37)
+       --end edge, 0 min-->
+  D  (virtual destination)
+  T(P) = sum of edge weights = 56 min (33 nodes, 34 edges including S and D)
+
+Southmead Hospital (4 stops) -> Hengrove Park (2 stops), leaving 09:00 - no walking (lazy passenger)
+  S  (virtual source, t0 = 09:00)
+       --start edge, wait 0 min-->
+  v = (Southmead Hospital, 09:00, route 505 trip VJ7bda7f60.., k=1)
+       --travel edge, 2 min-->
+  v = (Dorian Way, 09:02, route 505 trip VJ7bda7f60.., k=2)
+       --travel edge, 1 min-->
+  v = (Dorian Road, 09:03, route 505 trip VJ7bda7f60.., k=3)
+       --travel edge, 2 min-->
+  v = (Muller Road Top, 09:05, route 505 trip VJ7bda7f60.., k=4)
+       --transfer edge, 0 min-->
+  v = (Muller Road Top, 09:05, route 76 trip VJ4284b23c.., k=19)
+       --travel edge, 2 min-->
+  v = (Churchways Avenue, 09:07, route 76 trip VJ4284b23c.., k=20)
+       --travel edge, 2 min-->
+  v = (Ashley Down Road, 09:09, route 76 trip VJ4284b23c.., k=21)
+       --travel edge, 1 min-->
+  v = (Nevil Road, 09:10, route 76 trip VJ4284b23c.., k=22)
+       --travel edge, 1 min-->
+  v = (Hatherley Road, 09:11, route 76 trip VJ4284b23c.., k=23)
+       --travel edge, 2 min-->
+  v = (Sommerville Road, 09:13, route 76 trip VJ4284b23c.., k=24)
+       --travel edge, 3 min-->
+  v = (Zetland Road Junction, 09:16, route 76 trip VJ4284b23c.., k=25)
+       --travel edge, 1 min-->
+  v = (Montpelier High School, 09:17, route 76 trip VJ4284b23c.., k=26)
+       --travel edge, 2 min-->
+  v = (Nine Tree Hill, 09:19, route 76 trip VJ4284b23c.., k=27)
+       --travel edge, 3 min-->
+  v = (Stokes Croft, 09:22, route 76 trip VJ4284b23c.., k=28)
+       --travel edge, 4 min-->
+  v = (Rupert Street, 09:26, route 76 trip VJ4284b23c.., k=29)
+       --travel edge, 5 min-->
+  v = (The Centre, 09:31, route 76 trip VJ4284b23c.., k=30)
+       --travel edge, 5 min-->
+  v = (Redcliff Hill, 09:36, route 76 trip VJ4284b23c.., k=31)
+       --travel edge, 1 min-->
+  v = (Bedminster Parade, 09:37, route 76 trip VJ4284b23c.., k=32)
+       --travel edge, 2 min-->
+  v = (Dalby Avenue, 09:39, route 76 trip VJ4284b23c.., k=33)
+       --travel edge, 4 min-->
+  v = (West Street, 09:43, route 76 trip VJ4284b23c.., k=34)
+       --travel edge, 1 min-->
+  v = (Chessel Street, 09:44, route 76 trip VJ4284b23c.., k=35)
+       --travel edge, 1 min-->
+  v = (Parson Street Stn, 09:45, route 76 trip VJ4284b23c.., k=36)
+       --travel edge, 2 min-->
+  v = (Highbury Road, 09:47, route 76 trip VJ4284b23c.., k=37)
+       --travel edge, 1 min-->
+  v = (Vale Lane, 09:48, route 76 trip VJ4284b23c.., k=38)
+       --travel edge, 1 min-->
+  v = (Crantock Avenue, 09:49, route 76 trip VJ4284b23c.., k=39)
+       --travel edge, 1 min-->
+  v = (Headley Park Avenue, 09:50, route 76 trip VJ4284b23c.., k=40)
+       --travel edge, 1 min-->
+  v = (St Peters Rise, 09:51, route 76 trip VJ4284b23c.., k=41)
+       --travel edge, 1 min-->
+  v = (Vicarage Road, 09:52, route 76 trip VJ4284b23c.., k=42)
+       --travel edge, 2 min-->
+  v = (Perrycroft Road, 09:54, route 76 trip VJ4284b23c.., k=43)
+       --travel edge, 1 min-->
+  v = (Hareclive Road, 09:55, route 76 trip VJ4284b23c.., k=44)
+       --travel edge, 1 min-->
+  v = (Gatcombe Road, 09:56, route 76 trip VJ4284b23c.., k=45)
+       --travel edge, 1 min-->
+  v = (Lenover Gardens, 09:57, route 76 trip VJ4284b23c.., k=46)
+       --travel edge, 2 min-->
+  v = (Symes Avenue, 09:59, route 76 trip VJ4284b23c.., k=47)
+       --travel edge, 1 min-->
+  v = (Urmston House, 10:00, route 76 trip VJ4284b23c.., k=48)
+       --travel edge, 1 min-->
+  v = (Bridge Campus, 10:01, route 76 trip VJ4284b23c.., k=49)
+       --transfer edge, 0 min-->
+  v = (Bridge Campus, 10:01, route 36 trip VJ30cc7067.., k=15)
+       --travel edge, 3 min-->
+  v = (Hengrove Park, 10:04, route 36 trip VJ30cc7067.., k=16)
+       --end edge, 0 min-->
+  D  (virtual destination)
+  T(P) = sum of edge weights = 64 min (37 nodes, 38 edges including S and D)
+
+Southmead Hospital (4 stops) -> Hengrove Park (2 stops), leaving 09:00 - with walking
+  S  (virtual source, t0 = 09:00)
+       --start edge, wait 0 min-->
+  v = (Southmead Hospital, 09:00, route 505 trip VJ7bda7f60.., k=1)
+       --travel edge, 2 min-->
+  v = (Dorian Way, 09:02, route 505 trip VJ7bda7f60.., k=2)
+       --travel edge, 1 min-->
+  v = (Dorian Road, 09:03, route 505 trip VJ7bda7f60.., k=3)
+       --travel edge, 2 min-->
+  v = (Muller Road Top, 09:05, route 505 trip VJ7bda7f60.., k=4)
+       --transfer edge, 0 min-->
+  v = (Muller Road Top, 09:05, route 76 trip VJ9eee5e43.., k=19)
+       --travel edge, 2 min-->
+  v = (Churchways Avenue, 09:07, route 76 trip VJ9eee5e43.., k=20)
+       --travel edge, 2 min-->
+  v = (Ashley Down Road, 09:09, route 76 trip VJ9eee5e43.., k=21)
+       --travel edge, 1 min-->
+  v = (Nevil Road, 09:10, route 76 trip VJ9eee5e43.., k=22)
+       --travel edge, 1 min-->
+  v = (Hatherley Road, 09:11, route 76 trip VJ9eee5e43.., k=23)
+       --travel edge, 2 min-->
+  v = (Sommerville Road, 09:13, route 76 trip VJ9eee5e43.., k=24)
+       --travel edge, 3 min-->
+  v = (Zetland Road Junction, 09:16, route 76 trip VJ9eee5e43.., k=25)
+       --travel edge, 1 min-->
+  v = (Montpelier High School, 09:17, route 76 trip VJ9eee5e43.., k=26)
+       --travel edge, 2 min-->
+  v = (Nine Tree Hill, 09:19, route 76 trip VJ9eee5e43.., k=27)
+       --travel edge, 3 min-->
+  v = (Stokes Croft, 09:22, route 76 trip VJ9eee5e43.., k=28)
+       --travel edge, 4 min-->
+  v = (Rupert Street, 09:26, route 76 trip VJ9eee5e43.., k=29)
+       --travel edge, 5 min-->
+  v = (The Centre, 09:31, route 76 trip VJ9eee5e43.., k=30)
+       --travel edge, 5 min-->
+  v = (Redcliff Hill, 09:36, route 76 trip VJ9eee5e43.., k=31)
+       --travel edge, 1 min-->
+  v = (Bedminster Parade, 09:37, route 76 trip VJ9eee5e43.., k=32)
+       --travel edge, 2 min-->
+  v = (Dalby Avenue, 09:39, route 76 trip VJ9eee5e43.., k=33)
+       --travel edge, 4 min-->
+  v = (West Street, 09:43, route 76 trip VJ9eee5e43.., k=34)
+       --travel edge, 1 min-->
+  v = (Chessel Street, 09:44, route 76 trip VJ9eee5e43.., k=35)
+       --travel edge, 1 min-->
+  v = (Parson Street Stn, 09:45, route 76 trip VJ9eee5e43.., k=36)
+       --travel edge, 2 min-->
+  v = (Highbury Road, 09:47, route 76 trip VJ9eee5e43.., k=37)
+       --travel edge, 1 min-->
+  v = (Vale Lane, 09:48, route 76 trip VJ9eee5e43.., k=38)
+       --travel edge, 1 min-->
+  v = (Crantock Avenue, 09:49, route 76 trip VJ9eee5e43.., k=39)
+       --travel edge, 1 min-->
+  v = (Headley Park Avenue, 09:50, route 76 trip VJ9eee5e43.., k=40)
+       --travel edge, 1 min-->
+  v = (St Peters Rise, 09:51, route 76 trip VJ9eee5e43.., k=41)
+       --travel edge, 1 min-->
+  v = (Vicarage Road, 09:52, route 76 trip VJ9eee5e43.., k=42)
+       --travel edge, 2 min-->
+  v = (Perrycroft Road, 09:54, route 76 trip VJ9eee5e43.., k=43)
+       --travel edge, 1 min-->
+  v = (Hareclive Road, 09:55, route 76 trip VJ9eee5e43.., k=44)
+       --travel edge, 1 min-->
+  v = (Gatcombe Road, 09:56, route 76 trip VJ9eee5e43.., k=45)
+       --travel edge, 1 min-->
+  v = (Lenover Gardens, 09:57, route 76 trip VJ9eee5e43.., k=46)
+       --travel edge, 2 min-->
+  v = (Symes Avenue, 09:59, route 76 trip VJ9eee5e43.., k=47)
+       --travel edge, 1 min-->
+  v = (Urmston House, 10:00, route 76 trip VJ9eee5e43.., k=48)
+       --travel edge, 1 min-->
+  v = (Bridge Campus, 10:01, route 76 trip VJ9eee5e43.., k=49)
+       --transfer edge, 0 min-->
+  v = (Bridge Campus, 10:01, route 36 trip VJ30cc7067.., k=15)
+       --travel edge, 3 min-->
+  v = (Hengrove Park, 10:04, route 36 trip VJ30cc7067.., k=16)
+       --end edge, 0 min-->
+  D  (virtual destination)
+  T(P) = sum of edge weights = 64 min (37 nodes, 38 edges including S and D)
+
+Emersons Green (6 stops) -> Ashton Gate (3 stops), leaving 09:00 - no walking (lazy passenger)
+  S  (virtual source, t0 = 09:00)
+       --start edge, wait 2 min-->
+  v = (Church Farm Road, 09:02, route 48x trip VJ51f6a81f.., k=2)
+       --travel edge, 1 min-->
+  v = (Bett's Green, 09:03, route 48x trip VJ51f6a81f.., k=3)
+       --travel edge, 1 min-->
+  v = (Bromfield Walk, 09:04, route 48x trip VJ51f6a81f.., k=4)
+       --travel edge, 1 min-->
+  v = (Meadgate, 09:05, route 48x trip VJ51f6a81f.., k=5)
+       --travel edge, 2 min-->
+  v = (Westerleigh Road, 09:07, route 48x trip VJ51f6a81f.., k=6)
+       --travel edge, 0 min-->
+  v = (Springfield Road, 09:07, route 48x trip VJ51f6a81f.., k=7)
+       --travel edge, 2 min-->
+  v = (Beaufort Road, 09:09, route 48x trip VJ51f6a81f.., k=8)
+       --travel edge, 1 min-->
+  v = (Blackhorse Lane, 09:10, route 48x trip VJ51f6a81f.., k=9)
+       --travel edge, 2 min-->
+  v = (The Trident, 09:12, route 48x trip VJ51f6a81f.., k=10)
+       --travel edge, 2 min-->
+  v = (Leap Bridge, 09:14, route 48x trip VJ51f6a81f.., k=11)
+       --travel edge, 0 min-->
+  v = (Sandringham Avenue, 09:14, route 48x trip VJ51f6a81f.., k=12)
+       --travel edge, 1 min-->
+  v = (Oakdale Road, 09:15, route 48x trip VJ51f6a81f.., k=13)
+       --travel edge, 2 min-->
+  v = (The Horseshoe, 09:17, route 48x trip VJ51f6a81f.., k=14)
+       --travel edge, 2 min-->
+  v = (Christchurch Avenue, 09:19, route 48x trip VJ51f6a81f.., k=15)
+       --travel edge, 1 min-->
+  v = (Hurstwood Road, 09:20, route 48x trip VJ51f6a81f.., k=16)
+       --travel edge, 1 min-->
+  v = (Cassell Road, 09:21, route 48x trip VJ51f6a81f.., k=17)
+       --travel edge, 1 min-->
+  v = (Stanbury Avenue, 09:22, route 48x trip VJ51f6a81f.., k=18)
+       --travel edge, 2 min-->
+  v = (Cross Hands, 09:24, route 48x trip VJ51f6a81f.., k=19)
+       --travel edge, 2 min-->
+  v = (New Station Road, 09:26, route 48x trip VJ51f6a81f.., k=20)
+       --travel edge, 2 min-->
+  v = (Hockeys Lane, 09:28, route 48x trip VJ51f6a81f.., k=21)
+       --travel edge, 2 min-->
+  v = (Lodge Causeway, 09:30, route 48x trip VJ51f6a81f.., k=22)
+       --travel edge, 2 min-->
+  v = (Alcove Road, 09:32, route 48x trip VJ51f6a81f.., k=23)
+       --travel edge, 1 min-->
+  v = (Huyton Road, 09:33, route 48x trip VJ51f6a81f.., k=24)
+       --travel edge, 1 min-->
+  v = (Royate Hill, 09:34, route 48x trip VJ51f6a81f.., k=25)
+       --travel edge, 3 min-->
+  v = (Eastville Park, 09:37, route 48x trip VJ51f6a81f.., k=26)
+       --travel edge, 9 min-->
+  v = (Bond Street, 09:46, route 48x trip VJ51f6a81f.., k=27)
+       --transfer edge, 2 min-->
+  v = (Bond Street, 09:48, route 41 trip VJ7700afdd.., k=26)
+       --travel edge, 2 min-->
+  v = (Rupert Street, 09:50, route 41 trip VJ7700afdd.., k=27)
+       --travel edge, 2 min-->
+  v = (The Centre, 09:52, route 41 trip VJ7700afdd.., k=28)
+       --travel edge, 1 min-->
+  v = (Anchor Road, 09:53, route 41 trip VJ7700afdd.., k=29)
+       --travel edge, 0 min-->
+  v = (Gasworks Lane, 09:53, route 41 trip VJ7700afdd.., k=30)
+       --travel edge, 1 min-->
+  v = (Hotwell Road, 09:54, route 41 trip VJ7700afdd.., k=31)
+       --travel edge, 1 min-->
+  v = (Merchants Road, 09:55, route 41 trip VJ7700afdd.., k=32)
+       --transfer edge, 5 min-->
+  v = (Merchants Road, 10:00, route X6 trip VJ0026476f.., k=6)
+       --travel edge, 3 min-->
+  v = (Winterstoke Road, 10:03, route X6 trip VJ0026476f.., k=7)
+       --travel edge, 2 min-->
+  v = (David Lloyd Leisure Centre, 10:05, route X6 trip VJ0026476f.., k=8)
+       --transfer edge, 4 min-->
+  v = (David Lloyd Leisure Centre, 10:09, route U2 trip VJec06341c.., k=64)
+       --travel edge, 0 min-->
+  v = (The Ashton, 10:09, route U2 trip VJec06341c.., k=65)
+       --travel edge, 2 min-->
+  v = (Blackmoors Lane, 10:11, route U2 trip VJec06341c.., k=66)
+       --end edge, 0 min-->
+  D  (virtual destination)
+  T(P) = sum of edge weights = 71 min (39 nodes, 40 edges including S and D)
+
+Emersons Green (6 stops) -> Ashton Gate (3 stops), leaving 09:00 - with walking
+  S  (virtual source, t0 = 09:00)
+       --start edge, wait 2 min-->
+  v = (Church Farm Road, 09:02, route 48x trip VJ35457c78.., k=2)
+       --travel edge, 1 min-->
+  v = (Bett's Green, 09:03, route 48x trip VJ35457c78.., k=3)
+       --travel edge, 1 min-->
+  v = (Bromfield Walk, 09:04, route 48x trip VJ35457c78.., k=4)
+       --travel edge, 1 min-->
+  v = (Meadgate, 09:05, route 48x trip VJ35457c78.., k=5)
+       --travel edge, 2 min-->
+  v = (Westerleigh Road, 09:07, route 48x trip VJ35457c78.., k=6)
+       --travel edge, 0 min-->
+  v = (Springfield Road, 09:07, route 48x trip VJ35457c78.., k=7)
+       --travel edge, 2 min-->
+  v = (Beaufort Road, 09:09, route 48x trip VJ35457c78.., k=8)
+       --travel edge, 1 min-->
+  v = (Blackhorse Lane, 09:10, route 48x trip VJ35457c78.., k=9)
+       --travel edge, 2 min-->
+  v = (The Trident, 09:12, route 48x trip VJ35457c78.., k=10)
+       --travel edge, 2 min-->
+  v = (Leap Bridge, 09:14, route 48x trip VJ35457c78.., k=11)
+       --travel edge, 0 min-->
+  v = (Sandringham Avenue, 09:14, route 48x trip VJ35457c78.., k=12)
+       --travel edge, 1 min-->
+  v = (Oakdale Road, 09:15, route 48x trip VJ35457c78.., k=13)
+       --travel edge, 2 min-->
+  v = (The Horseshoe, 09:17, route 48x trip VJ35457c78.., k=14)
+       --travel edge, 2 min-->
+  v = (Christchurch Avenue, 09:19, route 48x trip VJ35457c78.., k=15)
+       --travel edge, 1 min-->
+  v = (Hurstwood Road, 09:20, route 48x trip VJ35457c78.., k=16)
+       --travel edge, 1 min-->
+  v = (Cassell Road, 09:21, route 48x trip VJ35457c78.., k=17)
+       --travel edge, 1 min-->
+  v = (Stanbury Avenue, 09:22, route 48x trip VJ35457c78.., k=18)
+       --travel edge, 2 min-->
+  v = (Cross Hands, 09:24, route 48x trip VJ35457c78.., k=19)
+       --travel edge, 2 min-->
+  v = (New Station Road, 09:26, route 48x trip VJ35457c78.., k=20)
+       --travel edge, 2 min-->
+  v = (Hockeys Lane, 09:28, route 48x trip VJ35457c78.., k=21)
+       --travel edge, 2 min-->
+  v = (Lodge Causeway, 09:30, route 48x trip VJ35457c78.., k=22)
+       --travel edge, 2 min-->
+  v = (Alcove Road, 09:32, route 48x trip VJ35457c78.., k=23)
+       --travel edge, 1 min-->
+  v = (Huyton Road, 09:33, route 48x trip VJ35457c78.., k=24)
+       --travel edge, 1 min-->
+  v = (Royate Hill, 09:34, route 48x trip VJ35457c78.., k=25)
+       --travel edge, 3 min-->
+  v = (Eastville Park, 09:37, route 48x trip VJ35457c78.., k=26)
+       --travel edge, 9 min-->
+  v = (Bond Street, 09:46, route 48x trip VJ35457c78.., k=27)
+       --travel edge, 4 min-->
+  v = (The Centre, 09:50, route 48x trip VJ35457c78.., k=28)
+       --walk edge, 5 min-->
+  v = (The Centre, 09:55, route 9 trip VJe78684d4.., k=7)
+       --travel edge, 1 min-->
+  v = (Anchor Road, 09:56, route 9 trip VJe78684d4.., k=8)
+       --travel edge, 1 min-->
+  v = (Gasworks Lane, 09:57, route 9 trip VJe78684d4.., k=9)
+       --travel edge, 2 min-->
+  v = (Merchants Road, 09:59, route 9 trip VJe78684d4.., k=10)
+       --transfer edge, 1 min-->
+  v = (Merchants Road, 10:00, route X1 trip VJ2a3f44b2.., k=6)
+       --travel edge, 3 min-->
+  v = (Winterstoke Road, 10:03, route X1 trip VJ2a3f44b2.., k=7)
+       --walk edge, 8 min-->
+  v = (Blackmoors Lane, 10:11, route U2 trip VJec06341c.., k=66)
+       --end edge, 0 min-->
+  D  (virtual destination)
+  T(P) = sum of edge weights = 71 min (34 nodes, 35 edges including S and D)
+
+Royal United Hospital (3 stops) -> Keynsham Station (6 stops), leaving 09:00 - no walking (lazy passenger)
+  S  (virtual source, t0 = 09:00)
+       --start edge, wait 6 min-->
+  v = (RUH - A&E, 09:06, route 4 trip VJ0b98300a.., k=13)
+       --travel edge, 1 min-->
+  v = (St John's, 09:07, route 4 trip VJ0b98300a.., k=14)
+       --travel edge, 1 min-->
+  v = (Chelsea Road, 09:08, route 4 trip VJ0b98300a.., k=15)
+       --travel edge, 1 min-->
+  v = (The Weston, 09:09, route 4 trip VJ0b98300a.., k=16)
+       --transfer edge, 24 min-->
+  v = (The Weston, 09:33, route U5 trip VJ8845969c.., k=10)
+       --travel edge, 2 min-->
+  v = (Bellotts Road, 09:35, route U5 trip VJ8845969c.., k=11)
+       --travel edge, 1 min-->
+  v = (Burnham Road, 09:36, route U5 trip VJ8845969c.., k=12)
+       --travel edge, 1 min-->
+  v = (Twerton Bridge, 09:37, route U5 trip VJ8845969c.., k=13)
+       --travel edge, 2 min-->
+  v = (Twerton Mill, 09:39, route U5 trip VJ8845969c.., k=14)
+       --travel edge, 3 min-->
+  v = (Newton Brook, 09:42, route U5 trip VJ8845969c.., k=15)
+       --travel edge, 1 min-->
+  v = (Twerton Fork, 09:43, route U5 trip VJ8845969c.., k=16)
+       --travel edge, 2 min-->
+  v = (The Globe, 09:45, route U5 trip VJ8845969c.., k=17)
+       --transfer edge, 2 min-->
+  v = (The Globe, 09:47, route A4 trip VJ15ee4a1b.., k=15)
+       --travel edge, 2 min-->
+  v = (Corston Lane, 09:49, route A4 trip VJ15ee4a1b.., k=16)
+       --travel edge, 2 min-->
+  v = (The Shallows, 09:51, route A4 trip VJ15ee4a1b.., k=17)
+       --travel edge, 1 min-->
+  v = (Tyning Road, 09:52, route A4 trip VJ15ee4a1b.., k=18)
+       --travel edge, 1 min-->
+  v = (Lansdown Road, 09:53, route A4 trip VJ15ee4a1b.., k=19)
+       --travel edge, 0 min-->
+  v = (Norman Road, 09:53, route A4 trip VJ15ee4a1b.., k=20)
+       --travel edge, 1 min-->
+  v = (Copse Road, 09:54, route A4 trip VJ15ee4a1b.., k=21)
+       --travel edge, 1 min-->
+  v = (Pixash Lane, 09:55, route A4 trip VJ15ee4a1b.., k=22)
+       --travel edge, 1 min-->
+  v = (Ellsbridge House, 09:56, route A4 trip VJ15ee4a1b.., k=23)
+       --travel edge, 2 min-->
+  v = (Unity Road, 09:58, route A4 trip VJ15ee4a1b.., k=24)
+       --travel edge, 2 min-->
+  v = (Wellsway, 10:00, route A4 trip VJ15ee4a1b.., k=25)
+       --travel edge, 1 min-->
+  v = (Memorial Park, 10:01, route A4 trip VJ15ee4a1b.., k=26)
+       --travel edge, 1 min-->
+  v = (Ashton Way, 10:02, route A4 trip VJ15ee4a1b.., k=27)
+       --travel edge, 2 min-->
+  v = (Keynsham Church, 10:04, route A4 trip VJ15ee4a1b.., k=28)
+       --end edge, 0 min-->
+  D  (virtual destination)
+  T(P) = sum of edge weights = 64 min (26 nodes, 27 edges including S and D)
+
+Royal United Hospital (3 stops) -> Keynsham Station (6 stops), leaving 09:00 - with walking
+  S  (virtual source, t0 = 09:00)
+       --start edge, wait 6 min-->
+  v = (RUH - A&E, 09:06, route 4 trip VJ0b98300a.., k=13)
+       --travel edge, 1 min-->
+  v = (St John's, 09:07, route 4 trip VJ0b98300a.., k=14)
+       --travel edge, 1 min-->
+  v = (Chelsea Road, 09:08, route 4 trip VJ0b98300a.., k=15)
+       --walk edge, 8 min-->
+  v = (Horstmann Close, 09:16, route X39 trip VJ369d5c56.., k=9)
+       --travel edge, 1 min-->
+  v = (Charmouth Road, 09:17, route X39 trip VJ369d5c56.., k=10)
+       --travel edge, 1 min-->
+  v = (Rudmore Park, 09:18, route X39 trip VJ369d5c56.., k=11)
+       --travel edge, 1 min-->
+  v = (Newbridge Gardens, 09:19, route X39 trip VJ369d5c56.., k=12)
+       --travel edge, 0 min-->
+  v = (Old Newbridge Hill, 09:19, route X39 trip VJ369d5c56.., k=13)
+       --travel edge, 2 min-->
+  v = (Twerton Fork, 09:21, route X39 trip VJ369d5c56.., k=14)
+       --travel edge, 2 min-->
+  v = (The Globe, 09:23, route X39 trip VJ369d5c56.., k=15)
+       --travel edge, 1 min-->
+  v = (Corston Lane, 09:24, route X39 trip VJ369d5c56.., k=16)
+       --travel edge, 1 min-->
+  v = (The Shallows, 09:25, route X39 trip VJ369d5c56.., k=17)
+       --travel edge, 2 min-->
+  v = (Tyning Road, 09:27, route X39 trip VJ369d5c56.., k=18)
+       --travel edge, 1 min-->
+  v = (Lansdown Road, 09:28, route X39 trip VJ369d5c56.., k=19)
+       --travel edge, 0 min-->
+  v = (Norman Road, 09:28, route X39 trip VJ369d5c56.., k=20)
+       --travel edge, 1 min-->
+  v = (Copse Road, 09:29, route X39 trip VJ369d5c56.., k=21)
+       --travel edge, 1 min-->
+  v = (Pixash Lane, 09:30, route X39 trip VJ369d5c56.., k=22)
+       --travel edge, 1 min-->
+  v = (Ellsbridge House, 09:31, route X39 trip VJ369d5c56.., k=23)
+       --travel edge, 5 min-->
+  v = (Hicks Gate, 09:36, route X39 trip VJ369d5c56.., k=24)
+       --walk edge, 4 min-->
+  v = (Hicks Gate, 09:40, route 43 trip VJ3489f705.., k=48)
+       --travel edge, 4 min-->
+  v = (Keynsham Cemetery, 09:44, route 43 trip VJ3489f705.., k=49)
+       --travel edge, 1 min-->
+  v = (Rugby Club, 09:45, route 43 trip VJ3489f705.., k=50)
+       --travel edge, 1 min-->
+  v = (Keynsham Church, 09:46, route 43 trip VJ3489f705.., k=51)
+       --end edge, 0 min-->
+  D  (virtual destination)
+  T(P) = sum of edge weights = 46 min (23 nodes, 24 edges including S and D)
+
+Weston-super-Mare Station (4 stops) -> Airport Bus Station (6 stops), leaving 09:00 - no walking (lazy passenger)
+  S  (virtual source, t0 = 09:00)
+       --start edge, wait 0 min-->
+  v = (Station Approach, 09:00, route A3 trip VJ1be90a75.., k=1)
+       --travel edge, 1 min-->
+  v = (Interchange, 09:01, route A3 trip VJ1be90a75.., k=2)
+       --travel edge, 2 min-->
+  v = (Stafford Road, 09:03, route A3 trip VJ1be90a75.., k=3)
+       --travel edge, 1 min-->
+  v = (Langford Road, 09:04, route A3 trip VJ1be90a75.., k=4)
+       --travel edge, 0 min-->
+  v = (Birchwood Avenue, 09:04, route A3 trip VJ1be90a75.., k=5)
+       --travel edge, 1 min-->
+  v = (Laburnum Road, 09:05, route A3 trip VJ1be90a75.., k=6)
+       --travel edge, 0 min-->
+  v = (Chesham Road South, 09:05, route A3 trip VJ1be90a75.., k=7)
+       --travel edge, 1 min-->
+  v = (South West Skills Campus, 09:06, route A3 trip VJ1be90a75.., k=8)
+       --travel edge, 1 min-->
+  v = (Chelswood Avenue, 09:07, route A3 trip VJ1be90a75.., k=9)
+       --travel edge, 1 min-->
+  v = (Mead Vale, 09:08, route A3 trip VJ1be90a75.., k=10)
+       --travel edge, 1 min-->
+  v = (Annandale Avenue, 09:09, route A3 trip VJ1be90a75.., k=11)
+       --travel edge, 1 min-->
+  v = (Station Road, 09:10, route A3 trip VJ1be90a75.., k=12)
+       --travel edge, 2 min-->
+  v = (Summer Lane, 09:12, route A3 trip VJ1be90a75.., k=13)
+       --travel edge, 1 min-->
+  v = (Worle Railway Station, 09:13, route A3 trip VJ1be90a75.., k=14)
+       --travel edge, 3 min-->
+  v = (Worle Interchange, 09:16, route A3 trip VJ1be90a75.., k=15)
+       --travel edge, 1 min-->
+  v = (St Georges Turn, 09:17, route A3 trip VJ1be90a75.., k=16)
+       --travel edge, 12 min-->
+  v = (Station Road, 09:29, route A3 trip VJ1be90a75.., k=17)
+       --travel edge, 4 min-->
+  v = (Millier Road, 09:33, route A3 trip VJ1be90a75.., k=18)
+       --travel edge, 3 min-->
+  v = (Littlewood Lane, 09:36, route A3 trip VJ1be90a75.., k=19)
+       --travel edge, 8 min-->
+  v = (Telephone Box, 09:44, route A3 trip VJ1be90a75.., k=20)
+       --travel edge, 5 min-->
+  v = (Public Transport Interchange, 09:49, route A3 trip VJ1be90a75.., k=21)
+       --end edge, 0 min-->
+  D  (virtual destination)
+  T(P) = sum of edge weights = 49 min (21 nodes, 22 edges including S and D)
+
+Weston-super-Mare Station (4 stops) -> Airport Bus Station (6 stops), leaving 09:00 - with walking
+  S  (virtual source, t0 = 09:00)
+       --start edge, wait 0 min-->
+  v = (Station Approach, 09:00, route A3 trip VJ7bc2620a.., k=1)
+       --travel edge, 1 min-->
+  v = (Interchange, 09:01, route A3 trip VJ7bc2620a.., k=2)
+       --travel edge, 2 min-->
+  v = (Stafford Road, 09:03, route A3 trip VJ7bc2620a.., k=3)
+       --travel edge, 1 min-->
+  v = (Langford Road, 09:04, route A3 trip VJ7bc2620a.., k=4)
+       --travel edge, 0 min-->
+  v = (Birchwood Avenue, 09:04, route A3 trip VJ7bc2620a.., k=5)
+       --travel edge, 1 min-->
+  v = (Laburnum Road, 09:05, route A3 trip VJ7bc2620a.., k=6)
+       --travel edge, 0 min-->
+  v = (Chesham Road South, 09:05, route A3 trip VJ7bc2620a.., k=7)
+       --travel edge, 1 min-->
+  v = (South West Skills Campus, 09:06, route A3 trip VJ7bc2620a.., k=8)
+       --travel edge, 1 min-->
+  v = (Chelswood Avenue, 09:07, route A3 trip VJ7bc2620a.., k=9)
+       --travel edge, 1 min-->
+  v = (Mead Vale, 09:08, route A3 trip VJ7bc2620a.., k=10)
+       --travel edge, 1 min-->
+  v = (Annandale Avenue, 09:09, route A3 trip VJ7bc2620a.., k=11)
+       --travel edge, 1 min-->
+  v = (Station Road, 09:10, route A3 trip VJ7bc2620a.., k=12)
+       --travel edge, 2 min-->
+  v = (Summer Lane, 09:12, route A3 trip VJ7bc2620a.., k=13)
+       --travel edge, 1 min-->
+  v = (Worle Railway Station, 09:13, route A3 trip VJ7bc2620a.., k=14)
+       --travel edge, 3 min-->
+  v = (Worle Interchange, 09:16, route A3 trip VJ7bc2620a.., k=15)
+       --travel edge, 1 min-->
+  v = (St Georges Turn, 09:17, route A3 trip VJ7bc2620a.., k=16)
+       --travel edge, 12 min-->
+  v = (Station Road, 09:29, route A3 trip VJ7bc2620a.., k=17)
+       --travel edge, 4 min-->
+  v = (Millier Road, 09:33, route A3 trip VJ7bc2620a.., k=18)
+       --travel edge, 3 min-->
+  v = (Littlewood Lane, 09:36, route A3 trip VJ7bc2620a.., k=19)
+       --travel edge, 8 min-->
+  v = (Telephone Box, 09:44, route A3 trip VJ7bc2620a.., k=20)
+       --travel edge, 5 min-->
+  v = (Public Transport Interchange, 09:49, route A3 trip VJ7bc2620a.., k=21)
+       --end edge, 0 min-->
+  D  (virtual destination)
+  T(P) = sum of edge weights = 49 min (21 nodes, 22 edges including S and D)
+
+Anchor Road (3 stops) -> Vicarage Road (3 stops), leaving 09:00 - no walking (lazy passenger)
+  S  (virtual source, t0 = 09:00)
+       --start edge, wait 5 min-->
+  v = (Anchor Road, 09:05, route X6 trip VJ6770504f.., k=37)
+       --travel edge, 3 min-->
+  v = (The Centre, 09:08, route X6 trip VJ6770504f.., k=38)
+       --travel edge, 4 min-->
+  v = (Bus Station, 09:12, route X6 trip VJ6770504f.., k=39)
+       --transfer edge, 1 min-->
+  v = (Bus Station, 09:13, route X39 trip VJ972b9db7.., k=1)
+       --travel edge, 5 min-->
+  v = (The Centre, 09:18, route X39 trip VJ972b9db7.., k=2)
+       --travel edge, 5 min-->
+  v = (Redcliffe Way, 09:23, route X39 trip VJ972b9db7.., k=3)
+       --travel edge, 1 min-->
+  v = (Temple Gate, 09:24, route X39 trip VJ972b9db7.., k=4)
+       --travel edge, 1 min-->
+  v = (Temple Meads Stn, 09:25, route X39 trip VJ972b9db7.., k=5)
+       --transfer edge, 4 min-->
+  v = (Temple Meads Stn, 09:29, route 100 trip VJac673888.., k=3)
+       --travel edge, 1 min-->
+  v = (Spring Street, 09:30, route 100 trip VJac673888.., k=4)
+       --travel edge, 1 min-->
+  v = (Bedminster Parade, 09:31, route 100 trip VJac673888.., k=5)
+       --travel edge, 1 min-->
+  v = (Dalby Avenue, 09:32, route 100 trip VJac673888.., k=6)
+       --travel edge, 1 min-->
+  v = (Wesley Street, 09:33, route 100 trip VJac673888.., k=7)
+       --travel edge, 0 min-->
+  v = (West Street, 09:33, route 100 trip VJac673888.., k=8)
+       --travel edge, 1 min-->
+  v = (Chessel Street, 09:34, route 100 trip VJac673888.., k=9)
+       --travel edge, 1 min-->
+  v = (Parson Street Stn, 09:34, route 100 trip VJac673888.., k=10)
+       --travel edge, 1 min-->
+  v = (Highbury Road, 09:35, route 100 trip VJac673888.., k=11)
+       --travel edge, 1 min-->
+  v = (Vale Lane, 09:36, route 100 trip VJac673888.., k=12)
+       --travel edge, 4 min-->
+  v = (Imperial Park, 09:40, route 100 trip VJac673888.., k=13)
+       --travel edge, 1 min-->
+  v = (Lakeshore Drive, 09:41, route 100 trip VJac673888.., k=14)
+       --travel edge, 2 min-->
+  v = (Perrycroft Road, 09:42, route 100 trip VJac673888.., k=15)
+       --travel edge, 1 min-->
+  v = (St Peter's Church, 09:43, route 100 trip VJac673888.., k=16)
+       --end edge, 0 min-->
+  D  (virtual destination)
+  T(P) = sum of edge weights = 43 min (22 nodes, 23 edges including S and D)
+
+Anchor Road (3 stops) -> Vicarage Road (3 stops), leaving 09:00 - with walking
+  S  (virtual source, t0 = 09:00)
+       --start edge, wait 1 min-->
+  v = (Anchor Road, 09:01, route 9 trip VJ24acea2e.., k=8)
+       --walk edge, 7 min-->
+  v = (The Centre, 09:08, route 75 trip VJ525ef97f.., k=35)
+       --travel edge, 4 min-->
+  v = (Redcliff Hill, 09:12, route 75 trip VJ525ef97f.., k=36)
+       --travel edge, 2 min-->
+  v = (Bedminster Parade, 09:14, route 75 trip VJ525ef97f.., k=37)
+       --travel edge, 1 min-->
+  v = (Dalby Avenue, 09:15, route 75 trip VJ525ef97f.., k=38)
+       --travel edge, 4 min-->
+  v = (West Street, 09:19, route 75 trip VJ525ef97f.., k=39)
+       --travel edge, 1 min-->
+  v = (Chessel Street, 09:20, route 75 trip VJ525ef97f.., k=40)
+       --travel edge, 2 min-->
+  v = (Parson Street Stn, 09:22, route 75 trip VJ525ef97f.., k=41)
+       --travel edge, 1 min-->
+  v = (Parson Street, 09:23, route 75 trip VJ525ef97f.., k=42)
+       --travel edge, 2 min-->
+  v = (Bishopsworth Road, 09:25, route 75 trip VJ525ef97f.., k=43)
+       --travel edge, 1 min-->
+  v = (Cheddar Grove, 09:26, route 75 trip VJ525ef97f.., k=44)
+       --travel edge, 0 min-->
+  v = (Wrington Crescent, 09:26, route 75 trip VJ525ef97f.., k=45)
+       --travel edge, 2 min-->
+  v = (Vicarage Road, 09:28, route 75 trip VJ525ef97f.., k=46)
+       --end edge, 0 min-->
+  D  (virtual destination)
+  T(P) = sum of edge weights = 28 min (13 nodes, 14 edges including S and D)
+
+Temple Meads (5 stops) -> Bath Bus Station (15 stops), leaving 23:00 - no walking (lazy passenger)
+  S  (virtual source, t0 = 23:00)
+       --start edge, wait 6 min-->
+  v = (Temple Meads Stn, 23:06, route 39 trip VJ7ff00d35.., k=5)
+       --travel edge, 2 min-->
+  v = (Totterdown Bridge, 23:08, route 39 trip VJ7ff00d35.., k=6)
+       --travel edge, 1 min-->
+  v = (Paintworks, 23:09, route 39 trip VJ7ff00d35.., k=7)
+       --travel edge, 1 min-->
+  v = (Arnos Court, 23:10, route 39 trip VJ7ff00d35.., k=8)
+       --travel edge, 2 min-->
+  v = (Tramway Road, 23:12, route 39 trip VJ7ff00d35.., k=9)
+       --travel edge, 1 min-->
+  v = (Eagle Road, 23:13, route 39 trip VJ7ff00d35.., k=10)
+       --travel edge, 1 min-->
+  v = (Brislington Square, 23:14, route 39 trip VJ7ff00d35.., k=11)
+       --travel edge, 1 min-->
+  v = (Flowers Hill, 23:15, route 39 trip VJ7ff00d35.., k=12)
+       --travel edge, 1 min-->
+  v = (Emery Road, 23:16, route 39 trip VJ7ff00d35.., k=13)
+       --travel edge, 1 min-->
+  v = (Brislington House, 23:17, route 39 trip VJ7ff00d35.., k=14)
+       --travel edge, 1 min-->
+  v = (Hicks Gate, 23:18, route 39 trip VJ7ff00d35.., k=15)
+       --travel edge, 2 min-->
+  v = (Keynsham Cemetery, 23:20, route 39 trip VJ7ff00d35.., k=16)
+       --travel edge, 1 min-->
+  v = (Rugby Club, 23:21, route 39 trip VJ7ff00d35.., k=17)
+       --travel edge, 1 min-->
+  v = (Keynsham Church, 23:22, route 39 trip VJ7ff00d35.., k=18)
+       --travel edge, 1 min-->
+  v = (Post Office, 23:23, route 39 trip VJ7ff00d35.., k=19)
+       --travel edge, 0 min-->
+  v = (Memorial Park, 23:23, route 39 trip VJ7ff00d35.., k=20)
+       --travel edge, 1 min-->
+  v = (The Talbot, 23:24, route 39 trip VJ7ff00d35.., k=21)
+       --travel edge, 1 min-->
+  v = (Unity Road, 23:25, route 39 trip VJ7ff00d35.., k=22)
+       --travel edge, 1 min-->
+  v = (Ellsbridge House, 23:26, route 39 trip VJ7ff00d35.., k=23)
+       --travel edge, 1 min-->
+  v = (Pixash Lane, 23:27, route 39 trip VJ7ff00d35.., k=24)
+       --travel edge, 1 min-->
+  v = (Copse Road, 23:28, route 39 trip VJ7ff00d35.., k=25)
+       --travel edge, 0 min-->
+  v = (Norman Road, 23:28, route 39 trip VJ7ff00d35.., k=26)
+       --travel edge, 1 min-->
+  v = (Tyning Road, 23:29, route 39 trip VJ7ff00d35.., k=27)
+       --travel edge, 1 min-->
+  v = (The Shallows, 23:30, route 39 trip VJ7ff00d35.., k=28)
+       --travel edge, 2 min-->
+  v = (Dryleaze, 23:32, route 39 trip VJ7ff00d35.., k=29)
+       --travel edge, 0 min-->
+  v = (Corston Lane, 23:32, route 39 trip VJ7ff00d35.., k=30)
+       --travel edge, 1 min-->
+  v = (The Globe, 23:33, route 39 trip VJ7ff00d35.., k=31)
+       --travel edge, 1 min-->
+  v = (Twerton Fork, 23:34, route 39 trip VJ7ff00d35.., k=32)
+       --travel edge, 2 min-->
+  v = (Newbridge Gardens, 23:36, route 39 trip VJ7ff00d35.., k=33)
+       --travel edge, 0 min-->
+  v = (Rudmore Park, 23:36, route 39 trip VJ7ff00d35.., k=34)
+       --travel edge, 1 min-->
+  v = (Charmouth Road, 23:37, route 39 trip VJ7ff00d35.., k=35)
+       --travel edge, 1 min-->
+  v = (Horstmann Close, 23:38, route 39 trip VJ7ff00d35.., k=36)
+       --travel edge, 1 min-->
+  v = (The Weston, 23:39, route 39 trip VJ7ff00d35.., k=37)
+       --travel edge, 1 min-->
+  v = (Windsor Villas, 23:40, route 39 trip VJ7ff00d35.., k=38)
+       --travel edge, 1 min-->
+  v = (Park Lane, 23:41, route 39 trip VJ7ff00d35.., k=39)
+       --travel edge, 0 min-->
+  v = (Comfortable Place, 23:41, route 39 trip VJ7ff00d35.., k=40)
+       --travel edge, 1 min-->
+  v = (Nile Street, 23:42, route 39 trip VJ7ff00d35.., k=41)
+       --travel edge, 1 min-->
+  v = (James Street West, 23:43, route 39 trip VJ7ff00d35.., k=42)
+       --travel edge, 1 min-->
+  v = (James Street West, 23:44, route 39 trip VJ7ff00d35.., k=43)
+       --travel edge, 2 min-->
+  v = (Bus Station, 23:46, route 39 trip VJ7ff00d35.., k=44)
+       --end edge, 0 min-->
+  D  (virtual destination)
+  T(P) = sum of edge weights = 46 min (40 nodes, 41 edges including S and D)
+
+Temple Meads (5 stops) -> Bath Bus Station (15 stops), leaving 23:00 - with walking
+  S  (virtual source, t0 = 23:00)
+       --start edge, wait 6 min-->
+  v = (Temple Meads Stn, 23:06, route 39 trip VJ4910328d.., k=5)
+       --travel edge, 2 min-->
+  v = (Totterdown Bridge, 23:08, route 39 trip VJ4910328d.., k=6)
+       --travel edge, 1 min-->
+  v = (Paintworks, 23:09, route 39 trip VJ4910328d.., k=7)
+       --travel edge, 1 min-->
+  v = (Arnos Court, 23:10, route 39 trip VJ4910328d.., k=8)
+       --travel edge, 2 min-->
+  v = (Tramway Road, 23:12, route 39 trip VJ4910328d.., k=9)
+       --travel edge, 1 min-->
+  v = (Eagle Road, 23:13, route 39 trip VJ4910328d.., k=10)
+       --travel edge, 1 min-->
+  v = (Brislington Square, 23:14, route 39 trip VJ4910328d.., k=11)
+       --travel edge, 1 min-->
+  v = (Flowers Hill, 23:15, route 39 trip VJ4910328d.., k=12)
+       --travel edge, 1 min-->
+  v = (Emery Road, 23:16, route 39 trip VJ4910328d.., k=13)
+       --travel edge, 1 min-->
+  v = (Brislington House, 23:17, route 39 trip VJ4910328d.., k=14)
+       --travel edge, 1 min-->
+  v = (Hicks Gate, 23:18, route 39 trip VJ4910328d.., k=15)
+       --travel edge, 2 min-->
+  v = (Keynsham Cemetery, 23:20, route 39 trip VJ4910328d.., k=16)
+       --travel edge, 1 min-->
+  v = (Rugby Club, 23:21, route 39 trip VJ4910328d.., k=17)
+       --travel edge, 1 min-->
+  v = (Keynsham Church, 23:22, route 39 trip VJ4910328d.., k=18)
+       --travel edge, 1 min-->
+  v = (Post Office, 23:23, route 39 trip VJ4910328d.., k=19)
+       --travel edge, 0 min-->
+  v = (Memorial Park, 23:23, route 39 trip VJ4910328d.., k=20)
+       --travel edge, 1 min-->
+  v = (The Talbot, 23:24, route 39 trip VJ4910328d.., k=21)
+       --travel edge, 1 min-->
+  v = (Unity Road, 23:25, route 39 trip VJ4910328d.., k=22)
+       --travel edge, 1 min-->
+  v = (Ellsbridge House, 23:26, route 39 trip VJ4910328d.., k=23)
+       --travel edge, 1 min-->
+  v = (Pixash Lane, 23:27, route 39 trip VJ4910328d.., k=24)
+       --travel edge, 1 min-->
+  v = (Copse Road, 23:28, route 39 trip VJ4910328d.., k=25)
+       --travel edge, 0 min-->
+  v = (Norman Road, 23:28, route 39 trip VJ4910328d.., k=26)
+       --travel edge, 1 min-->
+  v = (Tyning Road, 23:29, route 39 trip VJ4910328d.., k=27)
+       --travel edge, 1 min-->
+  v = (The Shallows, 23:30, route 39 trip VJ4910328d.., k=28)
+       --travel edge, 2 min-->
+  v = (Dryleaze, 23:32, route 39 trip VJ4910328d.., k=29)
+       --travel edge, 0 min-->
+  v = (Corston Lane, 23:32, route 39 trip VJ4910328d.., k=30)
+       --travel edge, 1 min-->
+  v = (The Globe, 23:33, route 39 trip VJ4910328d.., k=31)
+       --travel edge, 1 min-->
+  v = (Twerton Fork, 23:34, route 39 trip VJ4910328d.., k=32)
+       --travel edge, 2 min-->
+  v = (Newbridge Gardens, 23:36, route 39 trip VJ4910328d.., k=33)
+       --travel edge, 0 min-->
+  v = (Rudmore Park, 23:36, route 39 trip VJ4910328d.., k=34)
+       --travel edge, 1 min-->
+  v = (Charmouth Road, 23:37, route 39 trip VJ4910328d.., k=35)
+       --travel edge, 1 min-->
+  v = (Horstmann Close, 23:38, route 39 trip VJ4910328d.., k=36)
+       --travel edge, 1 min-->
+  v = (The Weston, 23:39, route 39 trip VJ4910328d.., k=37)
+       --travel edge, 1 min-->
+  v = (Windsor Villas, 23:40, route 39 trip VJ4910328d.., k=38)
+       --travel edge, 1 min-->
+  v = (Park Lane, 23:41, route 39 trip VJ4910328d.., k=39)
+       --travel edge, 0 min-->
+  v = (Comfortable Place, 23:41, route 39 trip VJ4910328d.., k=40)
+       --travel edge, 1 min-->
+  v = (Nile Street, 23:42, route 39 trip VJ4910328d.., k=41)
+       --travel edge, 1 min-->
+  v = (James Street West, 23:43, route 39 trip VJ4910328d.., k=42)
+       --travel edge, 1 min-->
+  v = (James Street West, 23:44, route 39 trip VJ4910328d.., k=43)
+       --travel edge, 2 min-->
+  v = (Bus Station, 23:46, route 39 trip VJ4910328d.., k=44)
+       --end edge, 0 min-->
+  D  (virtual destination)
+  T(P) = sum of edge weights = 46 min (40 nodes, 41 edges including S and D)

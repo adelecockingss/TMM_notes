@@ -139,27 +139,67 @@ def describe(G, path, t0):
     return lines, arrive, rides
 
 
+def node_path(G, path, t0, compact=True):
+    """The path through the graph as nodes v = (s, t, r, k) and the edges between them,
+    from the virtual source S to the virtual destination D, as defined in part (a).
+    compact=True shortens a long run of travel edges on one trip to its first and last node."""
+    t = calls.t
+    def node(v):
+        return (f"v = ({calls.stop_name[v]}, {gg.hm(t[v])}, route {calls.route_short_name[v]} "
+                f"trip {calls.trip_id[v][:10]}.., k={calls.k[v]})")
+    kinds = [edge_kind(G, a, b) for a, b in zip(path[:-1], path[1:])]
+    lines = [f"S  (virtual source, t0 = {gg.hm(t0)})",
+             f"     --start edge, wait {t[path[0]] - t0:.0f} min-->", node(path[0])]
+    i = 0
+    while i < len(kinds):
+        if compact and kinds[i] == gg.TRAVEL:
+            j = i
+            while j < len(kinds) and kinds[j] == gg.TRAVEL:
+                j += 1
+            if j - i > 2:
+                lines += [f"     --{j - i} travel edges ({j - i - 1} intermediate stops), "
+                          f"{t[path[j]] - t[path[i]]:.0f} min-->", node(path[j])]
+                i = j
+                continue
+        name = {gg.TRAVEL: "travel", gg.TRANSFER: "transfer", gg.WALK: "walk"}[kinds[i]]
+        lines += [f"     --{name} edge, {t[path[i + 1]] - t[path[i]]:.0f} min-->", node(path[i + 1])]
+        i += 1
+    lines += ["     --end edge, 0 min-->", "D  (virtual destination)",
+              f"T(P) = sum of edge weights = {t[path[-1]] - t0:.0f} min "
+              f"({len(path)} nodes, {len(path) + 1} edges including S and D)"]
+    return lines
+
+
 def search(G, origin, dest, depart):
+    """Returns (itinerary lines, node path lines, full node path lines)."""
     h, m = map(int, depart.split(":"))
     t0 = h * 60 + m
     path = journey_between(G, find_place(origin), find_place(dest), t0)
     if path is None:
-        return ["no journey found"]
+        return ["no journey found"], ["no path from S to D"], ["no path from S to D"]
     lines, arrive, rides = describe(G, path, t0)
-    return lines + [f"ARRIVE {gg.hm(arrive)}: {arrive - t0:.0f} min after {depart}, "
-                    f"{rides} bus(es), {max(rides - 1, 0)} change(s)"]
+    lines += [f"ARRIVE {gg.hm(arrive)}: {arrive - t0:.0f} min after {depart}, "
+              f"{rides} bus(es), {max(rides - 1, 0)} change(s)"]
+    return lines, node_path(G, path, t0), node_path(G, path, t0, compact=False)
 
 
 # %% Search each journey, with and without walking
 say(f"Journey searches on {FEED}, Wednesday 9 December 2026")
+paths, paths_full = [], []
 for origin, dest, depart in JOURNEYS:
     name = lambda p: stops.stop_name[stops.stop_id == p].iloc[0] if (stops.stop_id == p).any() else p
-    say(f"\n{name(origin)} ({len(find_place(origin))} stops) -> {name(dest)} "
-        f"({len(find_place(dest))} stops), leaving {depart}")
+    title = (f"{name(origin)} ({len(find_place(origin))} stops) -> {name(dest)} "
+             f"({len(find_place(dest))} stops), leaving {depart}")
+    say(f"\n{title}")
     for label, graph in [("no walking (lazy passenger)", G), ("with walking", G_walk)]:
+        lines, nodes, nodes_full = search(graph, origin, dest, depart)
         say(f"  {label}:")
-        for line in search(graph, origin, dest, depart):
+        for line in lines:
             say(f"    {line}")
+        paths += [f"\n{title} - {label}"] + [f"  {x}" for x in nodes]
+        paths_full += [f"\n{title} - {label}"] + [f"  {x}" for x in nodes_full]
 
 (HERE / "journeys_output.txt").write_text("\n".join(out), encoding="utf-8")
-print("\nsaved to journeys_output.txt")
+(HERE / "journeys_paths.txt").write_text("\n".join(paths), encoding="utf-8")
+(HERE / "journeys_paths_full.txt").write_text("\n".join(paths_full), encoding="utf-8")
+print("\nsaved to journeys_output.txt, journeys_paths.txt and journeys_paths_full.txt")
