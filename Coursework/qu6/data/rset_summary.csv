@@ -1,0 +1,10 @@
+quantity,seconds
+RSET from alarm (median),159.8
+RSET from alarm (95th pct),197.9
+RSET from alarm (max of runs),231.7
+  of which pre-movement 99th pct (median),114.1
+  movement after 99th pct starter (median),46.0
+time for 95% of occupants (median),129.2
+RSET incl. 60 s detection+alarm (95th pct),257.9
+Upper occupancy: RSET from alarm (95th pct),331.8
+Worst credible scenario: RSET from alarm (95th pct),331.8

@@ -1,0 +1,5 @@
+hand calculation,RSET_s
+"(a) low density: t_pre,99 + longest free walk",144.0
+"(b) worst room door: F_SM3 41.0 p / 0.92 p/s + t_pre,1",81.8
+"(c) whole floor plate: 556.0 p / 11.0 p/s all exits + walk + t_pre,1",104.7
+"(d) busiest final exit F_X_E12N: 139 p / 1.72 p/s + walk + t_pre,1",135.0

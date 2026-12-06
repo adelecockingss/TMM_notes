@@ -1,0 +1,31 @@
+id,floor,kind,x_px,y_px,name,bx0,by0,bx1,by1,area_m2,occ_central,occ_upper,occ_rule,width_m,eff_width_m,cap_pps,width_is_guess
+U_R1,UG,room,168,294,Teaching room R1 (zone 5),141.0,266.0,196.0,323.0,55.0,28,56,"teaching: 2.0 m2/p central, 1.0 m2/p upper",,,,
+U_R2,UG,room,168,376,Teaching room R2 (zone 5),141.0,343.0,196.0,410.0,64.7,33,65,"teaching: 2.0 m2/p central, 1.0 m2/p upper",,,,
+U_OFFW,UG,room,225,365,Offices W (zone 5),215.0,342.0,236.0,388.0,17.0,3,4,"office: 6.0 m2/p central, 5.0 m2/p upper",,,,
+U_RECOFF,UG,room,250,303,Reception office,239.0,287.0,262.0,320.0,13.3,3,3,"office: 6.0 m2/p central, 5.0 m2/p upper",,,,
+U_REC,UG,room,280,352,Reception lobby (waiting),262.0,334.0,302.0,368.0,23.9,5,20,guess 5; upper ADB 1.0 m2/p,,,,
+U_FOY,UG,room,388,312,Common room / foyer (zone 3),353.0,286.0,423.0,340.0,66.4,34,67,"common: 2.0 m2/p central, 1.0 m2/p upper",,,,
+U_E1,UG,room,466,320,Teaching room E1 (zone 4),428.0,285.0,506.0,358.0,100.0,50,100,"teaching: 2.0 m2/p central, 1.0 m2/p upper",,,,
+U_E2,UG,room,466,388,Teaching room E2 (zone 4),428.0,363.0,506.0,412.0,67.1,34,68,"teaching: 2.0 m2/p central, 1.0 m2/p upper",,,,
+U_OFFS,UG,room,388,396,3 offices S (zone 4),353.0,379.0,424.0,412.0,41.1,7,9,"office: 6.0 m2/p central, 5.0 m2/p upper",,,,
+U_D_R1,UG,door,188,325,,,,,,,,,,0.9,0.6,0.792,True
+U_D_R2,UG,door,188,342,,,,,,,,,,0.9,0.6,0.792,True
+U_J_X,UG,junction,206,334,,,,,,,,,,,,,
+U_J_LB,UG,door,238,333,,,,,,,,,,1.5,1.2,1.584,True
+U_D_OFFW,UG,door,237,352,,,,,,,,,,0.9,0.6,0.792,True
+U_D_RECOFF,UG,door,252,322,,,,,,,,,,0.9,0.6,0.792,True
+U_J_REC,UG,junction,265,340,,,,,,,,,,,,,
+U_ST_B,UG,stair,278,322,,,,,,,,,,1.5,1.2,1.212,True
+U_D_EL,UG,door,309,338,,,,,,,,,,1.8,1.5,1.98,True
+U_J_EL,UG,junction,325,343,,,,,,,,,,,,,
+U_D_FOY,UG,door,346,328,,,,,,,,,,1.0,0.7,0.924,True
+U_D_EC,UG,door,346,352,,,,,,,,,,1.5,1.2,1.584,True
+U_J_E1,UG,junction,365,369,,,,,,,,,,,,,
+U_J_E2,UG,junction,390,369,,,,,,,,,,,,,
+U_J_E3,UG,junction,418,366,,,,,,,,,,,,,
+U_D_OFFS,UG,door,390,378,,,,,,,,,,0.9,0.6,0.792,True
+U_D_E1,UG,door,428,352,,,,,,,,,,1.5,1.2,1.584,True
+U_D_E2,UG,door,425,374,,,,,,,,,,1.0,0.7,0.924,True
+U_X_MAIN,UG,exit,324,364,Main entrance (University Walk),,,,,,,,,1.8,1.5,1.98,True
+U_X_N,UG,exit,391,284,North door from foyer,,,,,,,,,1.2,0.9,1.188,True
+U_X_SW,UG,exit,206,412,"South door, zone-5 corridor",,,,,,,,,1.0,0.7,0.924,True

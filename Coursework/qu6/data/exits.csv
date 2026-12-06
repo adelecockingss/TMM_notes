@@ -1,0 +1,9 @@
+id,floor,name,width_m,cap_pps
+F_X_E12N,FF,Zone 12 north double door,1.6,1.716
+F_X_S,FF,SM1 external stair foot (south),1.0,0.924
+F_X_SW,FF,Stair-well (zone 14) external door,1.0,0.924
+F_X_TER,FF,West terrace steps,1.5,1.584
+F_X_W16,FF,Zone 16 corridor north doors,1.6,1.716
+U_X_MAIN,UG,Main entrance (University Walk),1.8,1.98
+U_X_N,UG,North door from foyer,1.2,1.188
+U_X_SW,UG,"South door, zone-5 corridor",1.0,0.924

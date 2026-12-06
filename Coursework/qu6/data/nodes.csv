@@ -1,0 +1,86 @@
+id,floor,kind,x_px,y_px,name,bx0,by0,bx1,by1,area_m2,occ_central,occ_upper,occ_rule,width_m,eff_width_m,cap_pps,width_is_guess
+U_R1,UG,room,168,294,Teaching room R1 (zone 5),141.0,266.0,196.0,323.0,55.0,28,56,"teaching: 2.0 m2/p central, 1.0 m2/p upper",,,,
+U_R2,UG,room,168,376,Teaching room R2 (zone 5),141.0,343.0,196.0,410.0,64.7,33,65,"teaching: 2.0 m2/p central, 1.0 m2/p upper",,,,
+U_OFFW,UG,room,225,365,Offices W (zone 5),215.0,342.0,236.0,388.0,17.0,3,4,"office: 6.0 m2/p central, 5.0 m2/p upper",,,,
+U_RECOFF,UG,room,250,303,Reception office,239.0,287.0,262.0,320.0,13.3,3,3,"office: 6.0 m2/p central, 5.0 m2/p upper",,,,
+U_REC,UG,room,280,352,Reception lobby (waiting),262.0,334.0,302.0,368.0,23.9,5,20,guess 5; upper ADB 1.0 m2/p,,,,
+U_FOY,UG,room,388,312,Common room / foyer (zone 3),353.0,286.0,423.0,340.0,66.4,34,67,"common: 2.0 m2/p central, 1.0 m2/p upper",,,,
+U_E1,UG,room,466,320,Teaching room E1 (zone 4),428.0,285.0,506.0,358.0,100.0,50,100,"teaching: 2.0 m2/p central, 1.0 m2/p upper",,,,
+U_E2,UG,room,466,388,Teaching room E2 (zone 4),428.0,363.0,506.0,412.0,67.1,34,68,"teaching: 2.0 m2/p central, 1.0 m2/p upper",,,,
+U_OFFS,UG,room,388,396,3 offices S (zone 4),353.0,379.0,424.0,412.0,41.1,7,9,"office: 6.0 m2/p central, 5.0 m2/p upper",,,,
+U_D_R1,UG,door,188,325,,,,,,,,,,0.9,0.6,0.792,True
+U_D_R2,UG,door,188,342,,,,,,,,,,0.9,0.6,0.792,True
+U_J_X,UG,junction,206,334,,,,,,,,,,,,,
+U_J_LB,UG,door,238,333,,,,,,,,,,1.5,1.2,1.584,True
+U_D_OFFW,UG,door,237,352,,,,,,,,,,0.9,0.6,0.792,True
+U_D_RECOFF,UG,door,252,322,,,,,,,,,,0.9,0.6,0.792,True
+U_J_REC,UG,junction,265,340,,,,,,,,,,,,,
+U_ST_B,UG,stair,278,322,,,,,,,,,,1.5,1.2,1.212,True
+U_D_EL,UG,door,309,338,,,,,,,,,,1.8,1.5,1.98,True
+U_J_EL,UG,junction,325,343,,,,,,,,,,,,,
+U_D_FOY,UG,door,346,328,,,,,,,,,,1.0,0.7,0.924,True
+U_D_EC,UG,door,346,352,,,,,,,,,,1.5,1.2,1.584,True
+U_J_E1,UG,junction,365,369,,,,,,,,,,,,,
+U_J_E2,UG,junction,390,369,,,,,,,,,,,,,
+U_J_E3,UG,junction,418,366,,,,,,,,,,,,,
+U_D_OFFS,UG,door,390,378,,,,,,,,,,0.9,0.6,0.792,True
+U_D_E1,UG,door,428,352,,,,,,,,,,1.5,1.2,1.584,True
+U_D_E2,UG,door,425,374,,,,,,,,,,1.0,0.7,0.924,True
+U_X_MAIN,UG,exit,324,364,Main entrance (University Walk),,,,,,,,,1.8,1.5,1.98,True
+U_X_N,UG,exit,391,284,North door from foyer,,,,,,,,,1.2,0.9,1.188,True
+U_X_SW,UG,exit,206,412,"South door, zone-5 corridor",,,,,,,,,1.0,0.7,0.924,True
+F_SM1,FF,room,680,785,SM1 lecture theatre (96 seats),634.0,748.0,727.0,816.0,111.0,97,97,96 fixed seats + lecturer,,,,
+F_SM2,FF,room,680,699,SM2 lecture theatre (76 seats),634.0,671.0,727.0,727.0,91.4,77,77,76 fixed seats + lecturer,,,,
+F_SM3,FF,room,970,787,SM3 teaching room (40 seats),942.0,750.0,999.0,824.0,74.0,41,75,40 seats + lecturer; upper ADB 1.0 m2/p,,,,
+F_SM4,FF,room,968,716,SM4 teaching room (32 seats),939.0,690.0,998.0,743.0,54.9,33,55,32 seats + lecturer; upper ADB 1.0 m2/p,,,,
+F_R12C,FF,room,892,787,Open study / lab R12c,849.0,750.0,937.0,824.0,114.3,58,115,"teaching: 2.0 m2/p central, 1.0 m2/p upper",,,,
+F_OFF12,FF,room,851,708,Office (zone 12),842.0,690.0,861.0,727.0,12.3,3,3,"office: 6.0 m2/p central, 5.0 m2/p upper",,,,
+F_STAFF,FF,room,890,703,Staff / kitchen room,866.0,690.0,916.0,717.0,23.7,4,24,staff room: 6 m2/p; upper ADB 1.0 m2/p,,,,
+F_LOB,FF,room,812,755,First-floor seating area,800.0,732.0,837.0,773.0,26.6,20,27,guess 20; upper ADB 1.0 m2/p,,,,
+F_TW1,FF,room,770,562,Tower room W1 (meeting?),754.0,527.0,787.0,598.0,41.1,7,42,office 6 m2/p; upper meeting room 1.0 m2/p,,,,
+F_TNE,FF,room,810,545,Tower office NE,800.0,528.0,821.0,561.0,12.2,3,3,"office: 6.0 m2/p central, 5.0 m2/p upper",,,,
+F_TE12,FF,room,810,588,Tower offices E1-E2,801.0,565.0,821.0,611.0,16.2,3,4,"office: 6.0 m2/p central, 5.0 m2/p upper",,,,
+F_TW2,FF,room,770,617,Tower office W2,754.0,601.0,787.0,634.0,19.1,4,4,"office: 6.0 m2/p central, 5.0 m2/p upper",,,,
+F_TE34,FF,room,810,636,Tower offices E3-E4,801.0,613.0,821.0,658.0,15.8,3,4,"office: 6.0 m2/p central, 5.0 m2/p upper",,,,
+F_TW34,FF,room,770,662,Tower offices W3-W4,754.0,636.0,787.0,688.0,30.1,6,7,"office: 6.0 m2/p central, 5.0 m2/p upper",,,,
+F_D_SM2a,FF,door,730,698,,,,,,,,,,1.5,1.2,1.584,True
+F_D_SM2b,FF,door,728,737,,,,,,,,,,1.5,1.2,1.584,True
+F_D_SM1,FF,door,730,757,,,,,,,,,,1.5,1.2,1.584,True
+F_D_SM1S,FF,door,663,817,,,,,,,,,,0.9,0.6,0.792,True
+F_J_W1,FF,junction,740,698,,,,,,,,,,,,,
+F_J_W2,FF,junction,740,740,,,,,,,,,,,,,
+F_J_W3,FF,junction,740,757,,,,,,,,,,,,,
+F_D_L16,FF,door,753,742,,,,,,,,,,1.6,1.3,1.716,True
+F_J_LOB,FF,junction,785,742,,,,,,,,,,,,,
+F_ST_T,FF,stair,772,728,,,,,,,,,,1.5,1.2,1.212,True
+F_J_T5,FF,junction,795,722,,,,,,,,,,,,,
+F_J_T4,FF,junction,795,682,,,,,,,,,,,,,
+F_J_T3,FF,junction,795,640,,,,,,,,,,,,,
+F_J_T2,FF,junction,795,600,,,,,,,,,,,,,
+F_J_T1,FF,junction,795,566,,,,,,,,,,,,,
+F_D_TNE,FF,door,797,562,,,,,,,,,,0.9,0.6,0.792,True
+F_D_TW1,FF,door,787,592,,,,,,,,,,0.9,0.6,0.792,True
+F_D_TE12,FF,door,799,590,,,,,,,,,,0.9,0.6,0.792,True
+F_D_TW2,FF,door,787,628,,,,,,,,,,0.9,0.6,0.792,True
+F_D_TE34,FF,door,799,640,,,,,,,,,,0.9,0.6,0.792,True
+F_D_TW34,FF,door,787,668,,,,,,,,,,0.9,0.6,0.792,True
+F_D_TW1a,FF,door,750,543,,,,,,,,,,1.5,1.2,1.584,True
+F_D_TW1b,FF,door,750,596,,,,,,,,,,1.5,1.2,1.584,True
+F_J_TER,FF,junction,735,570,,,,,,,,,,,,,
+F_D_SW,FF,door,804,678,,,,,,,,,,1.0,0.7,0.924,True
+F_SW,FF,junction,815,668,,,,,,,,,,,,,
+F_D_L12,FF,door,838,739,,,,,,,,,,1.0,0.7,0.924,True
+F_J_E1,FF,junction,852,742,,,,,,,,,,,,,
+F_J_E2,FF,junction,890,742,,,,,,,,,,,,,
+F_J_E3,FF,junction,925,742,,,,,,,,,,,,,
+F_J_E4,FF,junction,937,744,,,,,,,,,,,,,
+F_D_OFF12,FF,door,852,730,,,,,,,,,,0.9,0.6,0.792,True
+F_D_STAFF,FF,door,890,731,,,,,,,,,,0.9,0.6,0.792,True
+F_D_R12C,FF,door,890,750,,,,,,,,,,1.6,1.3,1.716,True
+F_D_SM4,FF,door,938,731,,,,,,,,,,1.0,0.7,0.924,True
+F_D_SM3,FF,door,943,751,,,,,,,,,,1.0,0.7,0.924,True
+F_X_SW,FF,exit,841,668,Stair-well (zone 14) external door,,,,,,,,,1.0,0.7,0.924,True
+F_X_E12N,FF,exit,925,684,Zone 12 north double door,,,,,,,,,1.6,1.3,1.716,True
+F_X_W16,FF,exit,742,685,Zone 16 corridor north doors,,,,,,,,,1.6,1.3,1.716,True
+F_X_TER,FF,exit,716,569,West terrace steps,,,,,,,,,1.5,1.2,1.584,True
+F_X_S,FF,exit,705,825,SM1 external stair foot (south),,,,,,,,,1.0,0.7,0.924,True

@@ -1,0 +1,9 @@
+exit,Base (central occupancy),Route: 50% head for main entrance,Route: queue-aware (quickest),Upper occupancy (ADB factors)
+F_X_E12N,139.0,68.8,138.7,272.0
+F_X_S,70.1,34.7,46.8,70.3
+F_X_SW,19.0,9.5,31.6,22.0
+F_X_TER,7.0,3.6,7.0,42.0
+F_X_W16,123.9,63.1,134.9,130.7
+U_X_MAIN,103.4,328.8,113.9,206.8
+U_X_N,32.6,16.5,32.2,64.2
+U_X_SW,61.0,30.9,50.9,121.0

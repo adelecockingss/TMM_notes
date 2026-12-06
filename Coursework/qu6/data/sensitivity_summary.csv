@@ -1,0 +1,15 @@
+scenario,N,runs,t_last_median,t_last_p95,t95_median,pre99_median,mean_delay,max_delay,t_last_UG,t_last_FF
+Base (central occupancy),556,300,159.8,197.9,129.2,114.1,11.8,49.8,141.8,155.9
+Upper occupancy (ADB factors),929,100,296.2,331.8,218.3,116.6,35.7,194.4,210.5,296.2
+Route: 50% head for main entrance,556,100,245.1,268.5,205.8,114.0,27.5,101.4,171.4,245.1
+Route: queue-aware (quickest),556,100,157.2,203.1,125.8,114.0,10.4,42.9,143.9,149.1
+Pre-movement fast (30-90 s),556,100,152.7,179.6,124.2,86.4,16.7,61.4,127.1,151.7
+Pre-movement slow (60-300 s),556,100,372.8,507.8,245.3,282.6,1.6,12.5,327.8,345.3
+Pre-movement independent (no room corr.),556,100,162.0,196.8,125.2,118.6,8.7,35.8,151.8,156.3
+Door flow x0.75 (1.0 p/m/s),556,100,174.7,203.8,149.0,114.0,20.7,71.1,147.0,173.9
+"Door flow x1.4 (1.85 p/m/s, Seyfried)",556,100,156.9,203.1,121.8,114.0,7.4,37.9,144.2,147.9
+Blocked: zone-16 north exit F_X_W16,556,100,188.1,203.8,164.1,114.0,20.2,81.4,143.9,186.7
+Blocked: zone-12 north exit F_X_E12N,556,100,226.2,249.6,187.7,114.0,24.9,103.0,143.9,226.2
+Blocked: main entrance U_X_MAIN,556,100,226.7,235.5,196.9,114.0,23.7,102.9,226.5,154.5
++90 people from floors 2-4 via stair 14,646,100,209.8,245.3,152.3,114.8,15.1,82.5,143.9,209.6
+Worst credible: upper occ. + F_X_W16 blocked,929,100,296.2,331.8,218.3,116.6,41.5,194.4,210.5,296.2
